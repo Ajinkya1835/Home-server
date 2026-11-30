@@ -343,6 +343,8 @@ MACHINE_LEARNING_MODEL_TTL=
 [/home/ajinkya/docker/mongo/.env]
 MONGO_ROOT_USER=
 MONGO_ROOT_PASSWORD=
+APP_USER=
+APP_PASSWORD=
 ```
 
 ## File fingerprints (scripts and compose files)
@@ -390,4 +392,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-01 01:20:05_
+_Last change recorded: 2026-12-01 01:30:10_

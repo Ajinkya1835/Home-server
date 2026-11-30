@@ -2,6 +2,12 @@
 
 Auto-generated, newest first.
 
+## 2026-12-01 01:30:10
+```diff
++APP_USER=
++APP_PASSWORD=
+```
+
 ## 2026-12-01 01:20:05
 ```diff
 +mongo | mongo:8.0 | 479e85ced54f
