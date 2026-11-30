@@ -2,6 +2,12 @@
 
 Auto-generated, newest first.
 
+## 2026-11-30 18:20:11
+```diff
++tcp 127.0.0.1:41679
++udp 224.0.0.251:5353
+```
+
 ## 2026-11-27 06:10:05
 ```diff
 pkg -binutils	2.38-4ubuntu2.12
