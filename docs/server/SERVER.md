@@ -134,6 +134,7 @@ tcp 127.0.0.1:19999
 tcp 127.0.0.1:2283
 tcp 127.0.0.1:3030
 tcp 127.0.0.1:445
+tcp 127.0.0.1:5037
 tcp 127.0.0.1:5678
 tcp 127.0.0.1:6080
 tcp 127.0.0.1:8081
@@ -166,7 +167,9 @@ tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8461
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8462
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8463
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8464
+udp 0.0.0.0:5353
 udp 127.0.0.53%lo:53
+udp *:5353
 udp [fe80::affc:b6a1:a0c7:1af3]%wlo1:546
 ```
 
@@ -377,4 +380,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-11-30 18:40:04_
+_Last change recorded: 2026-11-30 19:00:05_
