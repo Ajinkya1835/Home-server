@@ -264,7 +264,16 @@
         loadingStrategy: lazy
 - Databases:
   - MongoDB:
-      icon: mdi-database
-      description: Project DB — 100.94.248.64:27017 (auth on)
+      icon: mongodb.png
+      description: neuroai · 27017 · auth
       server: homelab
       container: mongo
+      widget:
+        type: customapi
+        url: http://netdata:19999/api/v1/data?chart=cgroup_mongo.mem_usage&after=-1&points=1&format=json
+        refreshInterval: 10000
+        mappings:
+          - field: data.0.1
+            label: RAM
+            format: float
+            suffix: ' MiB'
