@@ -44,6 +44,7 @@ immich_postgres | ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0
 immich_redis | docker.io/valkey/valkey:9@4963247afc4c | sha256:4963247afc4cd33c7d3b2d2816b9f7f8eeebab148d29056c2ca4d7cbc966f2d9
 immich_server | ghcr.io/immich-app/immich-server:v3 | fc880c1bf665
 jellyfin | jellyfin/jellyfin:latest | fea863d0cd9e
+mongo | mongo:8.0 | 479e85ced54f
 n8n | n8n-n8n | 2b5228af4416
 netdata | netdata/netdata:stable | 2da510023297
 portainer | portainer/portainer-ce:latest | 5f9b4bda5582
@@ -65,6 +66,7 @@ immich_postgres | 5432/tcp
 immich_redis | 6379/tcp
 immich_server | 127.0.0.1:2283->2283/tcp
 jellyfin | 127.0.0.1:8096->8096/tcp
+mongo | 100.94.248.64:27017->27017/tcp, 127.0.0.1:27017->27017/tcp
 n8n | 127.0.0.1:5678->5678/tcp
 netdata | 127.0.0.1:19999->19999/tcp
 portainer | 
@@ -84,6 +86,7 @@ graphs              running(1)          /home/ajinkya/docker/graphs/docker-compo
 homepage            running(1)          /home/ajinkya/docker/homepage/compose.yaml
 immich              running(3)          /home/ajinkya/docker/immich/compose.yaml
 jellyfin            running(1)          /home/ajinkya/Home-server/docker/jellyfin/compose.yaml,/home/ajinkya/Home-server/docker/jellyfin/compose.override.yaml
+mongo               running(1)          /home/ajinkya/docker/mongo/compose.yaml
 n8n                 running(1)          /home/ajinkya/docker/n8n/compose.yaml
 netdata             running(1)          /home/ajinkya/docker/netdata/compose.yaml
 scrutiny            running(1)          /home/ajinkya/docker/scrutiny/docker-compose.yml
@@ -94,6 +97,7 @@ vaultwarden         running(1)          /home/ajinkya/docker/vaultwarden/compose
 ## Docker volumes
 ```
 30ced274e523c7274cb35b6abe4299de539e0becd6432002aa2cc09ccf8a3b91
+4a5b471eed077d3561b883057fcc482f46f55521fa657c1f924b3cd8f741ba6c
 55a6db4dbd8ebad3190433a1ffae9ecd5a74d5f86455573a57b5ae0ce6a81fa6
 6b885692fa14b1fc7d224dbca86b954cf36fa0c67a589d75e9c402081201e440
 9e3f3daae2b77296794ed0c08c50d9085ef5fa02b816bf072ae9076f4d4a65e5
@@ -113,6 +117,7 @@ VOLUME_NAME
 ## Listening ports
 ```
 tcp 0.0.0.0:22
+tcp 100.94.248.64:27017
 tcp 100.94.248.64%tailscale0:10000
 tcp 100.94.248.64%tailscale0:443
 tcp 100.94.248.64%tailscale0:61581
@@ -132,6 +137,7 @@ tcp 100.94.248.64%tailscale0:8463
 tcp 100.94.248.64%tailscale0:8464
 tcp 127.0.0.1:19999
 tcp 127.0.0.1:2283
+tcp 127.0.0.1:27017
 tcp 127.0.0.1:3030
 tcp 127.0.0.1:445
 tcp 127.0.0.1:5037
@@ -334,6 +340,9 @@ DB_PASSWORD=
 DB_USERNAME=
 DB_DATABASE_NAME=
 MACHINE_LEARNING_MODEL_TTL=
+[/home/ajinkya/docker/mongo/.env]
+MONGO_ROOT_USER=
+MONGO_ROOT_PASSWORD=
 ```
 
 ## File fingerprints (scripts and compose files)
@@ -371,6 +380,7 @@ dc501dcbc105 /home/ajinkya/docker/edge/compose.yaml
 574ff774b593 /home/ajinkya/docker/immich/compose.yaml
 3f23bbe751fc /home/ajinkya/docker/jellyfin/compose.override.yaml
 6c5c196681b8 /home/ajinkya/docker/jellyfin/compose.yaml
+dd517b1dd9fd /home/ajinkya/docker/mongo/compose.yaml
 e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 177ca1d00e00 /home/ajinkya/docker/netdata/compose.yaml
 20f90fb20d49 /home/ajinkya/docker/tabstatus/compose.yaml
@@ -380,4 +390,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-11-30 19:00:05_
+_Last change recorded: 2026-12-01 01:20:05_

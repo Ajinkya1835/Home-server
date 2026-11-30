@@ -2,6 +2,20 @@
 
 Auto-generated, newest first.
 
+## 2026-12-01 01:20:05
+```diff
++mongo | mongo:8.0 | 479e85ced54f
++mongo | 100.94.248.64:27017->27017/tcp, 127.0.0.1:27017->27017/tcp
++mongo               running(1)          /home/ajinkya/docker/mongo/compose.yaml
++4a5b471eed077d3561b883057fcc482f46f55521fa657c1f924b3cd8f741ba6c
++tcp 100.94.248.64:27017
++tcp 127.0.0.1:27017
++[/home/ajinkya/docker/mongo/.env]
++MONGO_ROOT_USER=
++MONGO_ROOT_PASSWORD=
++dd517b1dd9fd /home/ajinkya/docker/mongo/compose.yaml
+```
+
 ## 2026-11-30 19:00:05
 ```diff
 +tcp 127.0.0.1:5037
