@@ -1,0 +1,23 @@
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: mongo
+    restart: unless-stopped
+    # root creds from .env; presence of MONGO_INITDB_ROOT_* enables --auth
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_ROOT_USER:?set MONGO_ROOT_USER in .env}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD:?set MONGO_ROOT_PASSWORD in .env}
+    # localhost for on-server projects, tailnet IP for laptop access
+    ports:
+      - "127.0.0.1:27017:27017"
+      - "100.94.248.64:27017:27017"
+    volumes:
+      - ./data:/data/db
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand({ping:1}).ok"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s

@@ -262,3 +262,9 @@
         name: arch
         src: https://ajinkya.tail32b205.ts.net:8462/arch.html
         loadingStrategy: lazy
+- Databases:
+  - MongoDB:
+      icon: mdi-database
+      description: Project DB — 100.94.248.64:27017 (auth on)
+      server: homelab
+      container: mongo
