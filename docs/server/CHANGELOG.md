@@ -2,6 +2,12 @@
 
 Auto-generated, newest first.
 
+## 2026-12-01 06:50:04
+```diff
+pkg -rsyslog	8.2112.0-2ubuntu2.5
+pkg +rsyslog	8.2112.0-2ubuntu2.6
+```
+
 ## 2026-12-01 01:30:10
 ```diff
 +APP_USER=
