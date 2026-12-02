@@ -2,6 +2,48 @@
 
 Auto-generated, newest first.
 
+## 2026-12-02 06:30:06
+```diff
+pkg -ca-certificates	20260816ubuntu0.22.04.2
+pkg +ca-certificates	20261130ubuntu0.22.04.1
+pkg -git	1:2.34.1-1ubuntu1.18
+pkg -git-man	1:2.34.1-1ubuntu1.18
+pkg +git	1:2.34.1-1ubuntu1.20
+pkg +git-man	1:2.34.1-1ubuntu1.20
+pkg -gstreamer1.0-plugins-good:amd64	1.20.3-0ubuntu1.11
+pkg -gstreamer1.0-pulseaudio:amd64	1.20.3-0ubuntu1.11
+pkg +gstreamer1.0-plugins-good:amd64	1.20.3-0ubuntu1.12
+pkg +gstreamer1.0-pulseaudio:amd64	1.20.3-0ubuntu1.12
+pkg -jq	1.6-2.1ubuntu3.2
+pkg +jq	1.6-2.1ubuntu3.3
+pkg -libexpat1:amd64	2.4.7-1ubuntu0.10
+pkg -libexpat1-dev:amd64	2.4.7-1ubuntu0.10
+pkg +libexpat1:amd64	2.4.7-1ubuntu0.11
+pkg +libexpat1-dev:amd64	2.4.7-1ubuntu0.11
+pkg -libgstreamer-plugins-good1.0-0:amd64	1.20.3-0ubuntu1.11
+pkg +libgstreamer-plugins-good1.0-0:amd64	1.20.3-0ubuntu1.12
+pkg -libicu70:amd64	70.1-2
+pkg +libicu70:amd64	70.1-2ubuntu1.1
+pkg -libjq1:amd64	1.6-2.1ubuntu3.2
+pkg +libjq1:amd64	1.6-2.1ubuntu3.3
+pkg -libsasl2-2:amd64	2.1.27+dfsg2-3ubuntu1.2
+pkg -libsasl2-modules:amd64	2.1.27+dfsg2-3ubuntu1.2
+pkg -libsasl2-modules-db:amd64	2.1.27+dfsg2-3ubuntu1.2
+pkg -libsasl2-modules-gssapi-mit:amd64	2.1.27+dfsg2-3ubuntu1.2
+pkg +libsasl2-2:amd64	2.1.27+dfsg2-3ubuntu1.3
+pkg +libsasl2-modules:amd64	2.1.27+dfsg2-3ubuntu1.3
+pkg +libsasl2-modules-db:amd64	2.1.27+dfsg2-3ubuntu1.3
+pkg +libsasl2-modules-gssapi-mit:amd64	2.1.27+dfsg2-3ubuntu1.3
+pkg -libslang2:amd64	2.3.2-5build4
+pkg +libslang2:amd64	2.3.2-5ubuntu0.1
+pkg -libsndfile1:amd64	1.0.31-2ubuntu0.2
+pkg +libsndfile1:amd64	1.0.31-2ubuntu0.3
+pkg -rsync	3.2.7-0ubuntu0.22.04.7
+pkg +rsync	3.2.8-0ubuntu0.22.04.1
+pkg -zip	3.0-12build2
+pkg +zip	3.0-12ubuntu0.1
+```
+
 ## 2026-12-01 06:50:04
 ```diff
 pkg -rsyslog	8.2112.0-2ubuntu2.5
