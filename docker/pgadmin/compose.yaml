@@ -21,6 +21,7 @@ services:
     networks:
       - default
       - immich
+      - pgvendor
 
 volumes:
   pgadmin_data:
@@ -28,4 +29,7 @@ volumes:
 networks:
   immich:
     name: immich_default
+    external: true
+  pgvendor:
+    name: pgvendor_default
     external: true
