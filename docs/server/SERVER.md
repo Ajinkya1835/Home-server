@@ -48,6 +48,7 @@ mongo | mongo:8.0 | 479e85ced54f
 n8n | n8n-n8n | 2b5228af4416
 netdata | netdata/netdata:stable | 2da510023297
 pgadmin | dpage/pgadmin4:9.19.0 | 3591b3d02910
+pg_vendor | postgres:16-alpine | f2f98726820d
 portainer | portainer/portainer-ce:latest | 5f9b4bda5582
 scrutiny | ghcr.io/analogj/scrutiny:latest-omnibus | 90062edac57a
 serverlog | alpine | be2656061b53
@@ -71,6 +72,7 @@ mongo | 100.94.248.64:27017->27017/tcp, 127.0.0.1:27017->27017/tcp
 n8n | 127.0.0.1:5678->5678/tcp
 netdata | 127.0.0.1:19999->19999/tcp
 pgadmin | 443/tcp, 127.0.0.1:8465->80/tcp
+pg_vendor | 127.0.0.1:5433->5432/tcp
 portainer | 
 scrutiny | 127.0.0.1:8085->8080/tcp
 serverlog | 
@@ -92,6 +94,7 @@ mongo               running(1)          /home/ajinkya/docker/mongo/compose.yaml
 n8n                 running(1)          /home/ajinkya/docker/n8n/compose.yaml
 netdata             running(1)          /home/ajinkya/docker/netdata/compose.yaml
 pgadmin             running(1)          /home/ajinkya/docker/pgadmin/compose.yaml
+pgvendor            running(1)          /home/ajinkya/docker/pgvendor/compose.yaml
 scrutiny            running(1)          /home/ajinkya/docker/scrutiny/docker-compose.yml
 tabstatus           running(1)          /home/ajinkya/docker/tabstatus/compose.yaml
 vaultwarden         running(1)          /home/ajinkya/docker/vaultwarden/compose.yaml
@@ -114,6 +117,7 @@ netdata_netdatacache
 netdata_netdataconfig
 netdata_netdatalib
 pgadmin_pgadmin_data
+pgvendor_pgdata
 portainer_data
 VOLUME_NAME
 ```
@@ -145,6 +149,7 @@ tcp 127.0.0.1:2283
 tcp 127.0.0.1:27017
 tcp 127.0.0.1:3030
 tcp 127.0.0.1:445
+tcp 127.0.0.1:5433
 tcp 127.0.0.1:5678
 tcp 127.0.0.1:6080
 tcp 127.0.0.1:8081
@@ -354,6 +359,10 @@ APP_PASSWORD=
 [/home/ajinkya/docker/pgadmin/.env]
 PGADMIN_EMAIL=
 PGADMIN_PASSWORD=
+[/home/ajinkya/docker/pgvendor/.env]
+POSTGRES_DB=
+POSTGRES_USER=
+POSTGRES_PASSWORD=
 ```
 
 ## File fingerprints (scripts and compose files)
@@ -395,6 +404,7 @@ dd517b1dd9fd /home/ajinkya/docker/mongo/compose.yaml
 e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 177ca1d00e00 /home/ajinkya/docker/netdata/compose.yaml
 d23e9c316ea9 /home/ajinkya/docker/pgadmin/compose.yaml
+1938fdea9069 /home/ajinkya/docker/pgvendor/compose.yaml
 20f90fb20d49 /home/ajinkya/docker/tabstatus/compose.yaml
 640dbfbeebfb /home/ajinkya/docker/vaultwarden/compose.yaml
 3edc5908147f /home/ajinkya/docker/filebrowser/docker-compose.yml
@@ -402,4 +412,4 @@ d23e9c316ea9 /home/ajinkya/docker/pgadmin/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-03 16:00:22_
+_Last change recorded: 2026-12-03 16:20:07_
