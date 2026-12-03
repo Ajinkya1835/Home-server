@@ -1,0 +1,31 @@
+name: pgadmin
+
+services:
+  pgadmin:
+    image: dpage/pgadmin4:9.19.0
+    container_name: pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD}
+      PGADMIN_CONFIG_SERVER_MODE: "True"
+      PGADMIN_CONFIG_MASTER_PASSWORD_REQUIRED: "False"
+      PGADMIN_CONFIG_UPGRADE_CHECK_ENABLED: "False"
+      PGADMIN_LISTEN_PORT: "80"
+      TZ: Asia/Kolkata
+    ports:
+      - "127.0.0.1:8465:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+      - ./servers.json:/pgadmin4/servers.json:ro
+    networks:
+      - default
+      - immich
+
+volumes:
+  pgadmin_data:
+
+networks:
+  immich:
+    name: immich_default
+    external: true
