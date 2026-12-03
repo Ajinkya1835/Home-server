@@ -47,6 +47,7 @@ jellyfin | jellyfin/jellyfin:latest | fea863d0cd9e
 mongo | mongo:8.0 | 479e85ced54f
 n8n | n8n-n8n | 2b5228af4416
 netdata | netdata/netdata:stable | 2da510023297
+pgadmin | dpage/pgadmin4:9.19.0 | 3591b3d02910
 portainer | portainer/portainer-ce:latest | 5f9b4bda5582
 scrutiny | ghcr.io/analogj/scrutiny:latest-omnibus | 90062edac57a
 serverlog | alpine | be2656061b53
@@ -69,6 +70,7 @@ jellyfin | 127.0.0.1:8096->8096/tcp
 mongo | 100.94.248.64:27017->27017/tcp, 127.0.0.1:27017->27017/tcp
 n8n | 127.0.0.1:5678->5678/tcp
 netdata | 127.0.0.1:19999->19999/tcp
+pgadmin | 443/tcp, 127.0.0.1:8465->80/tcp
 portainer | 
 scrutiny | 127.0.0.1:8085->8080/tcp
 serverlog | 
@@ -89,6 +91,7 @@ jellyfin            running(1)          /home/ajinkya/Home-server/docker/jellyfi
 mongo               running(1)          /home/ajinkya/docker/mongo/compose.yaml
 n8n                 running(1)          /home/ajinkya/docker/n8n/compose.yaml
 netdata             running(1)          /home/ajinkya/docker/netdata/compose.yaml
+pgadmin             running(1)          /home/ajinkya/docker/pgadmin/compose.yaml
 scrutiny            running(1)          /home/ajinkya/docker/scrutiny/docker-compose.yml
 tabstatus           running(1)          /home/ajinkya/docker/tabstatus/compose.yaml
 vaultwarden         running(1)          /home/ajinkya/docker/vaultwarden/compose.yaml
@@ -110,6 +113,7 @@ n8n_n8n_data
 netdata_netdatacache
 netdata_netdataconfig
 netdata_netdatalib
+pgadmin_pgadmin_data
 portainer_data
 VOLUME_NAME
 ```
@@ -135,6 +139,7 @@ tcp 100.94.248.64%tailscale0:8461
 tcp 100.94.248.64%tailscale0:8462
 tcp 100.94.248.64%tailscale0:8463
 tcp 100.94.248.64%tailscale0:8464
+tcp 100.94.248.64%tailscale0:8465
 tcp 127.0.0.1:19999
 tcp 127.0.0.1:2283
 tcp 127.0.0.1:27017
@@ -148,6 +153,7 @@ tcp 127.0.0.1:8090
 tcp 127.0.0.1:8092
 tcp 127.0.0.1:8096
 tcp 127.0.0.1:8462
+tcp 127.0.0.1:8465
 tcp 127.0.0.1:8480
 tcp 127.0.0.1:8888
 tcp 127.0.0.1:9120
@@ -171,6 +177,7 @@ tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8461
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8462
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8463
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8464
+tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8465
 udp 127.0.0.53%lo:53
 udp [fe80::affc:b6a1:a0c7:1af3]%wlo1:546
 ```
@@ -312,6 +319,9 @@ https://ajinkya.tail32b205.ts.net:8463 (tailnet only)
 https://ajinkya.tail32b205.ts.net:8464 (tailnet only)
 |-- / proxy http://127.0.0.1:9119
 
+https://ajinkya.tail32b205.ts.net:8465 (tailnet only)
+|-- / proxy http://127.0.0.1:8465
+
 ```
 
 ## .env variable names (values never stored)
@@ -384,7 +394,7 @@ dc501dcbc105 /home/ajinkya/docker/edge/compose.yaml
 dd517b1dd9fd /home/ajinkya/docker/mongo/compose.yaml
 e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 177ca1d00e00 /home/ajinkya/docker/netdata/compose.yaml
-1dbe56172fda /home/ajinkya/docker/pgadmin/compose.yaml
+d23e9c316ea9 /home/ajinkya/docker/pgadmin/compose.yaml
 20f90fb20d49 /home/ajinkya/docker/tabstatus/compose.yaml
 640dbfbeebfb /home/ajinkya/docker/vaultwarden/compose.yaml
 3edc5908147f /home/ajinkya/docker/filebrowser/docker-compose.yml
@@ -392,4 +402,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-03 15:50:13_
+_Last change recorded: 2026-12-03 16:00:22_
