@@ -2,6 +2,14 @@
 
 Auto-generated, newest first.
 
+## 2026-12-03 15:40:14
+```diff
+-tcp 127.0.0.1:5037
+-tcp 127.0.0.1:9119
+-udp 0.0.0.0:5353
+-udp *:5353
+```
+
 ## 2026-12-02 06:30:06
 ```diff
 pkg -ca-certificates	20260816ubuntu0.22.04.2
