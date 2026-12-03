@@ -341,6 +341,9 @@ MONGO_ROOT_USER=
 MONGO_ROOT_PASSWORD=
 APP_USER=
 APP_PASSWORD=
+[/home/ajinkya/docker/pgadmin/.env]
+PGADMIN_EMAIL=
+PGADMIN_PASSWORD=
 ```
 
 ## File fingerprints (scripts and compose files)
@@ -381,6 +384,7 @@ dc501dcbc105 /home/ajinkya/docker/edge/compose.yaml
 dd517b1dd9fd /home/ajinkya/docker/mongo/compose.yaml
 e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 177ca1d00e00 /home/ajinkya/docker/netdata/compose.yaml
+1dbe56172fda /home/ajinkya/docker/pgadmin/compose.yaml
 20f90fb20d49 /home/ajinkya/docker/tabstatus/compose.yaml
 640dbfbeebfb /home/ajinkya/docker/vaultwarden/compose.yaml
 3edc5908147f /home/ajinkya/docker/filebrowser/docker-compose.yml
@@ -388,4 +392,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-03 15:40:14_
+_Last change recorded: 2026-12-03 15:50:13_
