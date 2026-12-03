@@ -150,6 +150,8 @@ tcp 127.0.0.1:2283
 tcp 127.0.0.1:27017
 tcp 127.0.0.1:3030
 tcp 127.0.0.1:445
+tcp 127.0.0.1:5173
+tcp 127.0.0.1:5174
 tcp 127.0.0.1:5433
 tcp 127.0.0.1:5678
 tcp 127.0.0.1:6080
@@ -418,4 +420,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-03 19:40:04_
+_Last change recorded: 2026-12-03 20:00:14_
