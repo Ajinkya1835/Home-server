@@ -145,13 +145,11 @@ tcp 100.94.248.64%tailscale0:8462
 tcp 100.94.248.64%tailscale0:8463
 tcp 100.94.248.64%tailscale0:8464
 tcp 100.94.248.64%tailscale0:8465
-tcp 127.0.0.1:18315
 tcp 127.0.0.1:19999
 tcp 127.0.0.1:2283
 tcp 127.0.0.1:27017
 tcp 127.0.0.1:3030
 tcp 127.0.0.1:38243
-tcp 127.0.0.1:38799
 tcp 127.0.0.1:39413
 tcp 127.0.0.1:445
 tcp 127.0.0.1:46877
@@ -423,4 +421,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-03 17:50:11_
+_Last change recorded: 2026-12-03 18:00:10_
