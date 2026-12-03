@@ -128,6 +128,7 @@ tcp 0.0.0.0:22
 tcp 100.94.248.64:27017
 tcp 100.94.248.64%tailscale0:10000
 tcp 100.94.248.64%tailscale0:443
+tcp 100.94.248.64%tailscale0:5433
 tcp 100.94.248.64%tailscale0:61581
 tcp 100.94.248.64%tailscale0:8443
 tcp 100.94.248.64%tailscale0:8444
@@ -168,6 +169,7 @@ tcp [::]:22
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:10000
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:35376
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:443
+tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:5433
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8443
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8444
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8445
@@ -278,6 +280,10 @@ PATH=/usr/lib/sysstat:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 |-- tcp://100.94.248.64:8456
 |-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
 |--> tcp://127.0.0.1:9120
+|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+|-- tcp://100.94.248.64:5433
+|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+|--> tcp://127.0.0.1:5433
 
 https://ajinkya.tail32b205.ts.net:10000 (Funnel on)
 |-- / proxy http://127.0.0.1:8096
@@ -403,7 +409,7 @@ dc501dcbc105 /home/ajinkya/docker/edge/compose.yaml
 dd517b1dd9fd /home/ajinkya/docker/mongo/compose.yaml
 e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 177ca1d00e00 /home/ajinkya/docker/netdata/compose.yaml
-d23e9c316ea9 /home/ajinkya/docker/pgadmin/compose.yaml
+1baad1b312a3 /home/ajinkya/docker/pgadmin/compose.yaml
 1938fdea9069 /home/ajinkya/docker/pgvendor/compose.yaml
 20f90fb20d49 /home/ajinkya/docker/tabstatus/compose.yaml
 640dbfbeebfb /home/ajinkya/docker/vaultwarden/compose.yaml
@@ -412,4 +418,4 @@ d23e9c316ea9 /home/ajinkya/docker/pgadmin/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-03 16:20:07_
+_Last change recorded: 2026-12-03 16:30:05_

@@ -2,6 +2,18 @@
 
 Auto-generated, newest first.
 
+## 2026-12-03 16:30:05
+```diff
++tcp 100.94.248.64%tailscale0:5433
++tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:5433
++|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
++|-- tcp://100.94.248.64:5433
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
++|--> tcp://127.0.0.1:5433
+-d23e9c316ea9 /home/ajinkya/docker/pgadmin/compose.yaml
++1baad1b312a3 /home/ajinkya/docker/pgadmin/compose.yaml
+```
+
 ## 2026-12-03 16:20:07
 ```diff
 +pg_vendor | postgres:16-alpine | f2f98726820d
