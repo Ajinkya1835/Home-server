@@ -2,6 +2,42 @@
 
 Auto-generated, newest first.
 
+## 2026-12-04 06:10:04
+```diff
+pkg -libasound2:amd64	1.2.6.1-1ubuntu1.3
+pkg -libasound2-data	1.2.6.1-1ubuntu1.3
+pkg +libasound2:amd64	1.2.6.1-1ubuntu1.4
+pkg +libasound2-data	1.2.6.1-1ubuntu1.4
+pkg -libatopology2:amd64	1.2.6.1-1ubuntu1.3
+pkg +libatopology2:amd64	1.2.6.1-1ubuntu1.4
+pkg -libgpgme11:amd64	1.16.0-1.2ubuntu4.2
+pkg +libgpgme11:amd64	1.16.0-1.2ubuntu4.3
+pkg -libldb2:amd64	2:2.4.4-0ubuntu0.22.04.2
+pkg +libldb2:amd64	2:2.4.4-0ubuntu0.22.04.3
+pkg -libnghttp2-14:amd64	1.43.0-1ubuntu0.4
+pkg +libnghttp2-14:amd64	1.43.0-1ubuntu0.5
+pkg -libsasl2-2:amd64	2.1.27+dfsg2-3ubuntu1.3
+pkg -libsasl2-modules:amd64	2.1.27+dfsg2-3ubuntu1.3
+pkg -libsasl2-modules-db:amd64	2.1.27+dfsg2-3ubuntu1.3
+pkg -libsasl2-modules-gssapi-mit:amd64	2.1.27+dfsg2-3ubuntu1.3
+pkg +libsasl2-2:amd64	2.1.27+dfsg2-3ubuntu1.4
+pkg +libsasl2-modules:amd64	2.1.27+dfsg2-3ubuntu1.4
+pkg +libsasl2-modules-db:amd64	2.1.27+dfsg2-3ubuntu1.4
+pkg +libsasl2-modules-gssapi-mit:amd64	2.1.27+dfsg2-3ubuntu1.4
+pkg -libssl3:amd64	3.0.2-0ubuntu1.30
+pkg +libssl3:amd64	3.0.2-0ubuntu1.31
+pkg -libtiff5:amd64	4.3.0-6ubuntu0.14
+pkg +libtiff5:amd64	4.3.0-6ubuntu0.15
+pkg -openssl	3.0.2-0ubuntu1.30
+pkg +openssl	3.0.2-0ubuntu1.31
+pkg -python3-gpg	1.16.0-1.2ubuntu4.2
+pkg +python3-gpg	1.16.0-1.2ubuntu4.3
+pkg -python3-ldb	2:2.4.4-0ubuntu0.22.04.2
+pkg +python3-ldb	2:2.4.4-0ubuntu0.22.04.3
+pkg -rsyslog	8.2112.0-2ubuntu2.6
+pkg +rsyslog	8.2112.0-2ubuntu2.7
+```
+
 ## 2026-12-04 06:00:04
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
