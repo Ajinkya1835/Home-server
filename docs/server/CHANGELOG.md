@@ -2,6 +2,52 @@
 
 Auto-generated, newest first.
 
+## 2026-12-05 07:00:04
+```diff
+-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+-|-- tcp://100.94.248.64:8456
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+-|--> tcp://127.0.0.1:9120
++|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
++|-- tcp://100.94.248.64:8456
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
++|--> tcp://127.0.0.1:9120
+pkg -gdm3	42.0-1ubuntu7.22.04.4
+pkg +gdm3	42.0-1ubuntu7.22.04.6
+pkg -gir1.2-gdm-1.0:amd64	42.0-1ubuntu7.22.04.4
+pkg +gir1.2-gdm-1.0:amd64	42.0-1ubuntu7.22.04.6
+pkg -libgdm1	42.0-1ubuntu7.22.04.4
+pkg +libgdm1	42.0-1ubuntu7.22.04.6
+pkg -libperl5.34:amd64	5.34.0-3ubuntu1.10
+pkg +libperl5.34:amd64	5.34.0-3ubuntu1.11
+pkg -libsmbclient:amd64	2:4.15.13+dfsg-0ubuntu1.13
+pkg +libsmbclient:amd64	2:4.15.13+dfsg-0ubuntu1.14
+pkg -libsqlite3-0:amd64	3.37.2-2ubuntu0.8
+pkg +libsqlite3-0:amd64	3.37.2-2ubuntu0.10
+pkg -libwbclient0:amd64	2:4.15.13+dfsg-0ubuntu1.13
+pkg +libwbclient0:amd64	2:4.15.13+dfsg-0ubuntu1.14
+pkg -perl	5.34.0-3ubuntu1.10
+pkg -perl-base	5.34.0-3ubuntu1.10
+pkg -perl-modules-5.34	5.34.0-3ubuntu1.10
+pkg +perl	5.34.0-3ubuntu1.11
+pkg +perl-base	5.34.0-3ubuntu1.11
+pkg +perl-modules-5.34	5.34.0-3ubuntu1.11
+pkg -python3-samba	2:4.15.13+dfsg-0ubuntu1.13
+pkg +python3-samba	2:4.15.13+dfsg-0ubuntu1.14
+pkg -samba	2:4.15.13+dfsg-0ubuntu1.13
+pkg -samba-common	2:4.15.13+dfsg-0ubuntu1.13
+pkg -samba-common-bin	2:4.15.13+dfsg-0ubuntu1.13
+pkg -samba-dsdb-modules:amd64	2:4.15.13+dfsg-0ubuntu1.13
+pkg -samba-libs:amd64	2:4.15.13+dfsg-0ubuntu1.13
+pkg -samba-vfs-modules:amd64	2:4.15.13+dfsg-0ubuntu1.13
+pkg +samba	2:4.15.13+dfsg-0ubuntu1.14
+pkg +samba-common	2:4.15.13+dfsg-0ubuntu1.14
+pkg +samba-common-bin	2:4.15.13+dfsg-0ubuntu1.14
+pkg +samba-dsdb-modules:amd64	2:4.15.13+dfsg-0ubuntu1.14
+pkg +samba-libs:amd64	2:4.15.13+dfsg-0ubuntu1.14
+pkg +samba-vfs-modules:amd64	2:4.15.13+dfsg-0ubuntu1.14
+```
+
 ## 2026-12-05 06:50:04
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
