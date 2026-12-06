@@ -20,7 +20,7 @@ sda    465.8G Tech                    crypto_LUKS
 sdb    238.5G CONSISTENT SSD S7 256GB             
 ├─sdb1   512M                         vfat        /boot/efi
 └─sdb2   238G                         ext4        /
-sdc    931.5G EURX-63FH1Y0            ext4        /mnt/backup
+sdc        0B RTL9201                             
 ```
 
 ## Mounts (fstab)
@@ -67,7 +67,7 @@ homepage | 127.0.0.1:3030->3000/tcp
 immich_postgres | 5432/tcp
 immich_redis | 6379/tcp
 immich_server | 127.0.0.1:2283->2283/tcp
-jellyfin | 127.0.0.1:8096->8096/tcp
+jellyfin | 
 mongo | 100.94.248.64:27017->27017/tcp, 127.0.0.1:27017->27017/tcp
 n8n | 127.0.0.1:5678->5678/tcp
 netdata | 127.0.0.1:19999->19999/tcp
@@ -89,7 +89,7 @@ filebrowser         running(1)          /home/ajinkya/docker/filebrowser/docker-
 graphs              running(1)          /home/ajinkya/docker/graphs/docker-compose.yml
 homepage            running(1)          /home/ajinkya/docker/homepage/compose.yaml
 immich              running(3)          /home/ajinkya/docker/immich/compose.yaml
-jellyfin            running(1)          /home/ajinkya/Home-server/docker/jellyfin/compose.yaml,/home/ajinkya/Home-server/docker/jellyfin/compose.override.yaml
+jellyfin            exited(1)           /home/ajinkya/Home-server/docker/jellyfin/compose.yaml,/home/ajinkya/Home-server/docker/jellyfin/compose.override.yaml
 mongo               running(1)          /home/ajinkya/docker/mongo/compose.yaml
 n8n                 running(1)          /home/ajinkya/docker/n8n/compose.yaml
 netdata             running(1)          /home/ajinkya/docker/netdata/compose.yaml
@@ -157,7 +157,6 @@ tcp 127.0.0.1:8081
 tcp 127.0.0.1:8085
 tcp 127.0.0.1:8090
 tcp 127.0.0.1:8092
-tcp 127.0.0.1:8096
 tcp 127.0.0.1:8462
 tcp 127.0.0.1:8465
 tcp 127.0.0.1:8480
@@ -187,6 +186,7 @@ tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8464
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8465
 udp 127.0.0.53%lo:53
 udp [fe80::affc:b6a1:a0c7:1af3]%wlo1:546
+udp [fe80::ecd5:709f:a6ee:7334]%eno1:546
 ```
 
 ## Enabled services
@@ -248,7 +248,6 @@ yt-music.service
 
 ## Failed services
 ```
-● NetworkManager-wait-online.service loaded failed failed Network Manager Wait Online
 ```
 
 ## Cron (user and /etc/cron.d)
@@ -276,14 +275,14 @@ PATH=/usr/lib/sysstat:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 ```
 
 
-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
-|-- tcp://100.94.248.64:8456
-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
-|--> tcp://127.0.0.1:9120
 |-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
 |-- tcp://100.94.248.64:5433
 |-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
 |--> tcp://127.0.0.1:5433
+|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+|-- tcp://100.94.248.64:8456
+|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+|--> tcp://127.0.0.1:9120
 
 https://ajinkya.tail32b205.ts.net:10000 (Funnel on)
 |-- / proxy http://127.0.0.1:8096
@@ -418,4 +417,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-06 15:00:05_
+_Last change recorded: 2026-12-06 20:50:10_
