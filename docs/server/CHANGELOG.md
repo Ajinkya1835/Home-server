@@ -2,6 +2,17 @@
 
 Auto-generated, newest first.
 
+## 2026-12-07 21:40:11
+```diff
+-sdc        0B RTL9201                             
++sdc    931.5G EURX-63FH1Y0            ext4        /mnt/backup
+-jellyfin | 
++jellyfin | 127.0.0.1:8096->8096/tcp
+-jellyfin            exited(1)           /home/ajinkya/Home-server/docker/jellyfin/compose.yaml,/home/ajinkya/Home-server/docker/jellyfin/compose.override.yaml
++jellyfin            running(1)          /home/ajinkya/Home-server/docker/jellyfin/compose.yaml,/home/ajinkya/Home-server/docker/jellyfin/compose.override.yaml
++tcp 127.0.0.1:8096
+```
+
 ## 2026-12-07 21:10:06
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
