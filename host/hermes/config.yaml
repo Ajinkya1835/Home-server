@@ -8,6 +8,7 @@ attachments:
 plugins:
   clone_timeout_seconds: 300
   enabled:
+    - hermes-mobile-app-connector
     - minimalist-themes
     - quota
     - tool-slimmer
@@ -347,3 +348,5 @@ auxiliary:
   memory_query_rewrite:
     provider: nvidia
     model: nvidia/nemotron-3.5-lightning-30b-a3b
+_default_plugins_installed:
+  - hermes-mobile-app-connector
