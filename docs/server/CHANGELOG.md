@@ -2,6 +2,14 @@
 
 Auto-generated, newest first.
 
+## 2026-12-08 06:20:13
+```diff
+pkg -linux-libc-dev:amd64	5.15.0-204.214
+pkg +linux-libc-dev:amd64	5.15.0-208.218
+pkg -linux-tools-common	5.15.0-204.214
+pkg +linux-tools-common	5.15.0-208.218
+```
+
 ## 2026-12-08 06:10:04
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
