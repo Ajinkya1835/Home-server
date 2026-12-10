@@ -2,6 +2,18 @@
 
 Auto-generated, newest first.
 
+## 2026-12-10 12:50:04
+```diff
+-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+-|-- tcp://100.94.248.64:8456
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+-|--> tcp://127.0.0.1:9120
++|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
++|-- tcp://100.94.248.64:8456
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
++|--> tcp://127.0.0.1:9120
+```
+
 ## 2026-12-10 12:40:04
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
