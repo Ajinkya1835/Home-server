@@ -2,6 +2,50 @@
 
 Auto-generated, newest first.
 
+## 2026-12-10 06:10:13
+```diff
+-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+-|-- tcp://100.94.248.64:8456
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+-|--> tcp://127.0.0.1:9120
++|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
++|-- tcp://100.94.248.64:8456
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
++|--> tcp://127.0.0.1:9120
+pkg -cups	2.4.1op1-1ubuntu4.21
+pkg +cups	2.4.1op1-1ubuntu4.23
+pkg -cups-bsd	2.4.1op1-1ubuntu4.21
+pkg -cups-client	2.4.1op1-1ubuntu4.21
+pkg -cups-common	2.4.1op1-1ubuntu4.21
+pkg -cups-core-drivers	2.4.1op1-1ubuntu4.21
+pkg -cups-daemon	2.4.1op1-1ubuntu4.21
+pkg +cups-bsd	2.4.1op1-1ubuntu4.23
+pkg +cups-client	2.4.1op1-1ubuntu4.23
+pkg +cups-common	2.4.1op1-1ubuntu4.23
+pkg +cups-core-drivers	2.4.1op1-1ubuntu4.23
+pkg +cups-daemon	2.4.1op1-1ubuntu4.23
+pkg -cups-ipp-utils	2.4.1op1-1ubuntu4.21
+pkg +cups-ipp-utils	2.4.1op1-1ubuntu4.23
+pkg -cups-ppdc	2.4.1op1-1ubuntu4.21
+pkg -cups-server-common	2.4.1op1-1ubuntu4.21
+pkg +cups-ppdc	2.4.1op1-1ubuntu4.23
+pkg +cups-server-common	2.4.1op1-1ubuntu4.23
+pkg -dbus	1.12.20-2ubuntu4.2
+pkg -dbus-user-session	1.12.20-2ubuntu4.2
+pkg -dbus-x11	1.12.20-2ubuntu4.2
+pkg +dbus	1.12.20-2ubuntu4.3
+pkg +dbus-user-session	1.12.20-2ubuntu4.3
+pkg +dbus-x11	1.12.20-2ubuntu4.3
+pkg -libcups2:amd64	2.4.1op1-1ubuntu4.21
+pkg +libcups2:amd64	2.4.1op1-1ubuntu4.23
+pkg -libcupsimage2:amd64	2.4.1op1-1ubuntu4.21
+pkg +libcupsimage2:amd64	2.4.1op1-1ubuntu4.23
+pkg -libdbus-1-3:amd64	1.12.20-2ubuntu4.2
+pkg +libdbus-1-3:amd64	1.12.20-2ubuntu4.3
+pkg -libpopt0:amd64	1.18-3build1
+pkg +libpopt0:amd64	1.18-3ubuntu0.22.04.1
+```
+
 ## 2026-12-10 05:50:12
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
