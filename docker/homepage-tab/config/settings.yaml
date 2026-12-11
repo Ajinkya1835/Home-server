@@ -1,20 +1,45 @@
 title: Command Centre
+description: Tablet dashboard
 theme: dark
 color: slate
-headerStyle: clean
-hideVersion: true
-cardBlur: sm
+headerStyle: boxedWidgets
 statusStyle: dot
+target: _blank
+fullWidth: true
+useEqualHeights: true
+hideVersion: true
+disableCollapse: true
+language: en
+cardBlur: md
+
 layout:
-  Vitals:
+  Media:
+    tab: Home
+    icon: mdi-play-box-multiple
     style: row
-    columns: 2
-  Services:
+    columns: 3
+  Tools:
+    tab: Home
+    icon: mdi-toolbox-outline
     style: row
     columns: 3
   Ops:
+    tab: Home
+    icon: mdi-shield-check-outline
+    style: row
+    columns: 3
+  Live:
+    tab: Vitals
+    icon: mdi-pulse
     style: row
     columns: 2
-  Alerts:
+  Containers:
+    tab: Vitals
+    icon: mdi-docker
+    style: row
+    columns: 3
+  Architecture:
+    tab: Map
+    icon: mdi-sitemap
     style: row
     columns: 1

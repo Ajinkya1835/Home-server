@@ -1,58 +1,168 @@
 ---
-# Tablet command centre. Every href uses the Tailscale hostname so nothing
-# breaks when the LAN interface changes (eno1 .106 vs wlo1 .33). The tablet
-# reaches the box over Tailscale, not raw LAN ports.
+# Tablet command centre — 8" landscape, touch-first.
+# Every href uses the Tailscale hostname so nothing breaks when the LAN
+# interface changes (eno1 .106 vs wlo1 .33).
 
-- Services:
-  - Immich:
-      icon: immich.png
-      href: https://ajinkya.tail32b205.ts.net:8444
-      description: Photos
-      server: homelab
-      container: immich_server
-  - Jellyfin:
-      icon: jellyfin.png
-      href: https://ajinkya.tail32b205.ts.net:10000
-      description: Movies
-      server: homelab
-      container: jellyfin
-  - Vaultwarden:
-      icon: vaultwarden.png
-      href: https://ajinkya.tail32b205.ts.net:8455
-      description: Passwords
-      server: homelab
-      container: vaultwarden
-  - n8n:
-      icon: n8n.png
-      href: https://ajinkya.tail32b205.ts.net:8445
-      description: Automations
-      server: homelab
-      container: n8n
-  - File Browser:
-      icon: filebrowser.png
-      href: https://ajinkya.tail32b205.ts.net:8451
-      description: Files
-      server: homelab
-      container: filebrowser
-  - Dozzle:
-      icon: dozzle.png
-      href: https://ajinkya.tail32b205.ts.net:8454
-      description: Logs
-      server: homelab
-      container: dozzle
+- Media:
+    - Immich:
+        icon: immich.png
+        href: https://ajinkya.tail32b205.ts.net:8444
+        description: Photos and videos
+        server: homelab
+        container: immich_server
+    - Jellyfin:
+        icon: jellyfin.png
+        href: https://ajinkya.tail32b205.ts.net:10000
+        description: Movies and shows
+        server: homelab
+        container: jellyfin
+    - FileBrowser:
+        icon: filebrowser.png
+        href: https://ajinkya.tail32b205.ts.net:8451
+        description: Browse files
+        server: homelab
+        container: filebrowser
+
+- Tools:
+    - Vaultwarden:
+        icon: vaultwarden.png
+        href: https://ajinkya.tail32b205.ts.net:8455
+        description: Passwords
+        server: homelab
+        container: vaultwarden
+    - n8n:
+        icon: n8n.png
+        href: https://ajinkya.tail32b205.ts.net:8445
+        description: Automations
+        server: homelab
+        container: n8n
+    - Dozzle:
+        icon: dozzle.png
+        href: https://ajinkya.tail32b205.ts.net:8454
+        description: Container logs
+        server: homelab
+        container: dozzle
+    - Scrutiny:
+        icon: scrutiny.png
+        href: https://ajinkya.tail32b205.ts.net:8463
+        description: Drive health
+        server: homelab
+        container: scrutiny
+    - pgAdmin:
+        icon: pgadmin.png
+        href: https://ajinkya.tail32b205.ts.net:8465
+        description: Postgres admin
+        server: homelab
+        container: pgadmin
+    - ntfy:
+        icon: ntfy.png
+        href: https://ajinkya.tail32b205.ts.net:8095
+        description: Notifications
+        server: homelab
+        container: ntfy
 
 - Ops:
-  - Hermes:
-      icon: mdi-robot-outline
-      href: https://ajinkya.tail32b205.ts.net:8464
-      description: AI agent
-  - Netdata:
-      icon: netdata.png
-      href: https://ajinkya.tail32b205.ts.net:8461
-      description: Live metrics
-      server: homelab
-      container: netdata
-  - Full dashboard:
-      icon: mdi-monitor-dashboard
-      href: https://ajinkya.tail32b205.ts.net:8450
-      description: Desktop homepage
+    - Netdata:
+        icon: netdata.png
+        href: https://ajinkya.tail32b205.ts.net:8461
+        description: Live metrics
+        server: homelab
+        container: netdata
+    - Hermes:
+        icon: mdi-robot-outline
+        href: https://ajinkya.tail32b205.ts.net:8464
+        description: AI agent
+    - Tab Status:
+        icon: mdi-tab
+        href: https://ajinkya.tail32b205.ts.net:8457
+        description: Status page
+        server: homelab
+        container: tabstatus
+    - Desktop dashboard:
+        icon: mdi-monitor-dashboard
+        href: https://ajinkya.tail32b205.ts.net:8450
+        description: Full homepage
+    - Tailscale:
+        icon: tailscale.png
+        href: https://login.tailscale.com/admin/machines
+        description: Private network
+
+- Live:
+    - CPU:
+        icon: mdi-cpu-64-bit
+        description: Load by state
+        widget:
+          type: customapi
+          url: http://netdata:19999/api/v1/data?chart=system.cpu&after=-1&points=1&format=json
+          refreshInterval: 10000
+          mappings:
+            - field: data.0.6
+              label: User
+              format: float
+              suffix: '%'
+            - field: data.0.7
+              label: System
+              format: float
+              suffix: '%'
+            - field: data.0.9
+              label: IOWait
+              format: float
+              suffix: '%'
+    - RAM:
+        icon: mdi-memory
+        description: Memory
+        widget:
+          type: customapi
+          url: http://netdata:19999/api/v1/data?chart=system.ram&after=-1&points=1&format=json
+          refreshInterval: 10000
+          mappings:
+            - field: data.0.2
+              label: Used
+              format: float
+              suffix: ' MiB'
+            - field: data.0.3
+              label: Cache
+              format: float
+              suffix: ' MiB'
+
+- Containers:
+    - Homepage:
+        icon: homepage.png
+        href: https://ajinkya.tail32b205.ts.net:8450
+        description: This dashboard
+        server: homelab
+        container: homepage
+    - Tablet Homepage:
+        icon: mdi-tablet
+        href: https://ajinkya.tail32b205.ts.net:8450
+        description: Tablet view
+        server: homelab
+        container: homepage-tab
+    - Netdata:
+        icon: netdata.png
+        description: Monitoring
+        server: homelab
+        container: netdata
+    - Postgres:
+        icon: postgres.png
+        description: pg_vendor
+        server: homelab
+        container: pg_vendor
+    - MongoDB:
+        icon: mongodb.png
+        description: mongo
+        server: homelab
+        container: mongo
+    - ntfy:
+        icon: ntfy.png
+        description: Alerts
+        server: homelab
+        container: ntfy
+
+- Architecture:
+    - Architecture Map:
+        icon: mdi-graph-outline
+        href: https://ajinkya.tail32b205.ts.net:8462
+        description: System map
+        server: homelab
+        container: graphs

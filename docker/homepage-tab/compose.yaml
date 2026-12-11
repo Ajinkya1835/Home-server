@@ -22,3 +22,12 @@ services:
       - /mnt/hdd1:/mnt/hdd1:ro
     security_opt:
       - no-new-privileges:true
+    networks:
+      - default
+      # the Live widgets read netdata's API by container name
+      - monitoring
+
+networks:
+  monitoring:
+    name: netdata_default
+    external: true
