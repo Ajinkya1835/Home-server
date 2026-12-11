@@ -2,6 +2,35 @@
 
 Auto-generated, newest first.
 
+## 2026-12-12 00:10:15
+```diff
+-ntfy | binwiederhier/ntfy:latest | 921f9adcb868
+-ntfy | 127.0.0.1:8095->80/tcp
+-ntfy                running(1)          /home/ajinkya/docker/ntfy/compose.yaml
+-extras_ntfy-data
+-ntfy_ntfy-cache
+-ntfy_ntfy-data
+-tcp 100.94.248.64%tailscale0:8095
+-tcp 127.0.0.1:8095
+-tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8095
+-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+-|-- tcp://100.94.248.64:8456
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+-|--> tcp://127.0.0.1:9120
++|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
++|-- tcp://100.94.248.64:8456
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
++|--> tcp://127.0.0.1:9120
+-https://ajinkya.tail32b205.ts.net:8095 (tailnet only)
+-|-- / proxy http://127.0.0.1:8095
+-
+-1dbcdf5f2abd /home/ajinkya/bin/event
++62be2b2269fc /home/ajinkya/bin/event
+-41b7ab5e8335 /home/ajinkya/docker/homepage-tab/compose.yaml
++e24d9bff922b /home/ajinkya/docker/homepage-tab/compose.yaml
+-aafdb431fc18 /home/ajinkya/docker/ntfy/compose.yaml
+```
+
 ## 2026-12-12 00:00:07
 ```diff
 -ntfy | 
