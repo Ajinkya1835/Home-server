@@ -79,7 +79,7 @@ immich_redis | 6379/tcp
 immich_server | 127.0.0.1:2283->2283/tcp
 it-tools | 
 jellyfin | 127.0.0.1:8096->8096/tcp
-mongo | 100.94.248.64:27017->27017/tcp, 127.0.0.1:27017->27017/tcp
+mongo | 127.0.0.1:27017->27017/tcp
 n8n | 127.0.0.1:5678->5678/tcp
 netdata | 127.0.0.1:19999->19999/tcp
 ntfy | 
@@ -145,7 +145,6 @@ VOLUME_NAME
 ```
 tcp 0.0.0.0:22
 tcp 0.0.0.0:3031
-tcp 100.94.248.64:27017
 tcp 100.94.248.64%tailscale0:443
 tcp 100.94.248.64%tailscale0:5433
 tcp 100.94.248.64%tailscale0:61581
@@ -302,14 +301,14 @@ PATH=/usr/lib/sysstat:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 ```
 
 
-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
-|-- tcp://100.94.248.64:5433
-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
-|--> tcp://127.0.0.1:5433
 |-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
 |-- tcp://100.94.248.64:8456
 |-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
 |--> tcp://127.0.0.1:9120
+|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+|-- tcp://100.94.248.64:5433
+|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+|--> tcp://127.0.0.1:5433
 
 https://ajinkya.tail32b205.ts.net (Funnel on)
 |-- / proxy http://127.0.0.1:8480
@@ -424,14 +423,14 @@ f512666acfc4 /home/ajinkya/bin/watchdog
 cde75582fdfe /home/ajinkya/docker/dozzle/compose.yaml
 dc501dcbc105 /home/ajinkya/docker/edge/compose.yaml
 1aebff3450ae /home/ajinkya/docker/homepage/compose.yaml
-f72b8f490c94 /home/ajinkya/docker/homepage-tab/compose.yaml
+41b7ab5e8335 /home/ajinkya/docker/homepage-tab/compose.yaml
 574ff774b593 /home/ajinkya/docker/immich/compose.yaml
-60de116c760b /home/ajinkya/docker/jellyfin/compose.override.yaml
+3f23bbe751fc /home/ajinkya/docker/jellyfin/compose.override.yaml
 6c5c196681b8 /home/ajinkya/docker/jellyfin/compose.yaml
-dd517b1dd9fd /home/ajinkya/docker/mongo/compose.yaml
-e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
+6b8218c098c1 /home/ajinkya/docker/mongo/compose.yaml
+de8ff2fe8a6d /home/ajinkya/docker/n8n/compose.yaml
 177ca1d00e00 /home/ajinkya/docker/netdata/compose.yaml
-1baad1b312a3 /home/ajinkya/docker/pgadmin/compose.yaml
+aaa415ab4b0f /home/ajinkya/docker/pgadmin/compose.yaml
 1938fdea9069 /home/ajinkya/docker/pgvendor/compose.yaml
 20f90fb20d49 /home/ajinkya/docker/tabstatus/compose.yaml
 640dbfbeebfb /home/ajinkya/docker/vaultwarden/compose.yaml
@@ -440,4 +439,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-11 23:20:16_
+_Last change recorded: 2026-12-11 23:30:07_

@@ -2,6 +2,31 @@
 
 Auto-generated, newest first.
 
+## 2026-12-11 23:30:07
+```diff
+-mongo | 100.94.248.64:27017->27017/tcp, 127.0.0.1:27017->27017/tcp
++mongo | 127.0.0.1:27017->27017/tcp
+-tcp 100.94.248.64:27017
+-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+-|-- tcp://100.94.248.64:5433
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+-|--> tcp://127.0.0.1:5433
++|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
++|-- tcp://100.94.248.64:5433
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
++|--> tcp://127.0.0.1:5433
+-f72b8f490c94 /home/ajinkya/docker/homepage-tab/compose.yaml
++41b7ab5e8335 /home/ajinkya/docker/homepage-tab/compose.yaml
+-60de116c760b /home/ajinkya/docker/jellyfin/compose.override.yaml
++3f23bbe751fc /home/ajinkya/docker/jellyfin/compose.override.yaml
+-dd517b1dd9fd /home/ajinkya/docker/mongo/compose.yaml
+-e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
++6b8218c098c1 /home/ajinkya/docker/mongo/compose.yaml
++de8ff2fe8a6d /home/ajinkya/docker/n8n/compose.yaml
+-1baad1b312a3 /home/ajinkya/docker/pgadmin/compose.yaml
++aaa415ab4b0f /home/ajinkya/docker/pgadmin/compose.yaml
+```
+
 ## 2026-12-11 23:20:16
 ```diff
 -sdc    931.5G EURX-63FH1Y0            ext4        
