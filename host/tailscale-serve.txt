@@ -1,26 +1,18 @@
 
 # Funnel on:
-#     - https://ajinkya.tail32b205.ts.net:10000
 #     - https://ajinkya.tail32b205.ts.net
-#     - https://ajinkya.tail32b205.ts.net:8443
 
-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
-|-- tcp://100.94.248.64:5433
-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
-|--> tcp://127.0.0.1:5433
 |-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
 |-- tcp://100.94.248.64:8456
 |-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
 |--> tcp://127.0.0.1:9120
-
-https://ajinkya.tail32b205.ts.net:10000 (Funnel on)
-|-- / proxy http://127.0.0.1:8096
+|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+|-- tcp://100.94.248.64:5433
+|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+|--> tcp://127.0.0.1:5433
 
 https://ajinkya.tail32b205.ts.net (Funnel on)
 |-- / proxy http://127.0.0.1:8480
-
-https://ajinkya.tail32b205.ts.net:8443 (Funnel on)
-|-- / proxy http://127.0.0.1:8081
 
 https://ajinkya.tail32b205.ts.net:8444 (tailnet only)
 |-- / proxy http://127.0.0.1:2283

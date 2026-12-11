@@ -100,6 +100,7 @@ tcpdump
 tigervnc-common
 tigervnc-standalone-server
 time
+ttyd
 ubuntu-desktop
 ubuntu-desktop-minimal
 ubuntu-minimal
