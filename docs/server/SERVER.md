@@ -34,7 +34,7 @@ UUID=2761df04-6297-4f34-8333-9e58640a360c /mnt/backup ext4 defaults,nofail,x-sys
 ## Containers (name | image | image id)
 ```
 dashboard-caddy | caddy:2-alpine | 003a97808e78
-dashboard-glances | nicolargo/glances:latest-full | cba4ead5305e
+dashboard-glances | nicolargo/glances:4.3.3-full | db416df7832a
 dashboard-homepage | ghcr.io/gethomepage/homepage:latest | 4bc3722255a9
 dozzle | amir20/dozzle:latest | 74600d62dd73
 edge | nginx:alpine | 7fc0fb4af7bf
@@ -61,7 +61,7 @@ vaultwarden | vaultwarden/server:1.37.1 | ebdfe70701c6
 ## Container ports
 ```
 dashboard-caddy | 
-dashboard-glances | 192.168.29.106:61208->61208/tcp
+dashboard-glances | 192.168.29.106:61208->61208/tcp, 61209/tcp
 dashboard-homepage | 
 dozzle | 127.0.0.1:8888->8080/tcp
 edge | 127.0.0.1:8480->80/tcp
@@ -432,4 +432,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-11 22:20:15_
+_Last change recorded: 2026-12-11 22:30:06_

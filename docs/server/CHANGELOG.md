@@ -2,6 +2,14 @@
 
 Auto-generated, newest first.
 
+## 2026-12-11 22:30:06
+```diff
+-dashboard-glances | nicolargo/glances:latest-full | cba4ead5305e
++dashboard-glances | nicolargo/glances:4.3.3-full | db416df7832a
+-dashboard-glances | 192.168.29.106:61208->61208/tcp
++dashboard-glances | 192.168.29.106:61208->61208/tcp, 61209/tcp
+```
+
 ## 2026-12-11 22:20:15
 ```diff
 +dashboard-caddy | caddy:2-alpine | 003a97808e78
