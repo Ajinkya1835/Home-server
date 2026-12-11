@@ -45,10 +45,12 @@ homepage | ghcr.io/gethomepage/homepage:latest | 019d8f063a72
 immich_postgres | ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0@bcf63357191b | sha256:bcf63357191b76a916ae5eb93464d65c07511da41e3bf7a8416db519b40b1c23
 immich_redis | docker.io/valkey/valkey:9@4963247afc4c | sha256:4963247afc4cd33c7d3b2d2816b9f7f8eeebab148d29056c2ca4d7cbc966f2d9
 immich_server | ghcr.io/immich-app/immich-server:v3 | fc880c1bf665
+it-tools | corentinth/it-tools:latest | 8b8128748339
 jellyfin | jellyfin/jellyfin:latest | fea863d0cd9e
 mongo | mongo:8.0 | 479e85ced54f
 n8n | n8n-n8n | 2b5228af4416
 netdata | netdata/netdata:stable | 2da510023297
+ntfy | binwiederhier/ntfy:latest | 921f9adcb868
 pgadmin | dpage/pgadmin4:9.19.0 | 3591b3d02910
 pg_vendor | postgres:16-alpine | f2f98726820d
 portainer | portainer/portainer-ce:latest | 5f9b4bda5582
@@ -72,10 +74,12 @@ homepage | 127.0.0.1:3030->3000/tcp
 immich_postgres | 5432/tcp
 immich_redis | 6379/tcp
 immich_server | 127.0.0.1:2283->2283/tcp
+it-tools | 
 jellyfin | 
 mongo | 100.94.248.64:27017->27017/tcp, 127.0.0.1:27017->27017/tcp
 n8n | 127.0.0.1:5678->5678/tcp
 netdata | 127.0.0.1:19999->19999/tcp
+ntfy | 
 pgadmin | 443/tcp, 127.0.0.1:8465->80/tcp
 pg_vendor | 127.0.0.1:5433->5432/tcp
 portainer | 
@@ -91,6 +95,7 @@ NAME                STATUS              CONFIG FILES
 dashboard           running(3)          /opt/dashboard/docker-compose.yml
 dozzle              running(1)          /home/ajinkya/docker/dozzle/compose.yaml
 edge                running(1)          /home/ajinkya/docker/edge/compose.yaml
+extras              created(2)          /opt/dashboard/extras/docker-compose.yml
 filebrowser         running(1)          /home/ajinkya/docker/filebrowser/docker-compose.yml
 graphs              running(1)          /home/ajinkya/docker/graphs/docker-compose.yml
 homepage            running(1)          /home/ajinkya/docker/homepage/compose.yaml
@@ -116,6 +121,10 @@ vaultwarden         running(1)          /home/ajinkya/docker/vaultwarden/compose
 aef07fe723e4f9e8c7751ab626efd004a55cfb23c63a4536660608645d005316
 ce72a1888cbc2aa0fa70847e88b4fc60242cb06a2f65f225b24710ee76b9a3ae
 d3adf3f78184a9e0c86ea539ebbb5f29a07e21d1c09781a881a7f1ea98da2b4a
+extras_kuma-data
+extras_ntfy-data
+extras_scrutiny-config
+extras_scrutiny-db
 ff0a8798e51f81ee5187ce934a1d3bf1790e49efd1c27eef2a387df4ee3cba4b
 immich_model-cache
 n8n_n8n_data
@@ -290,14 +299,14 @@ PATH=/usr/lib/sysstat:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 ```
 
 
-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
-|-- tcp://100.94.248.64:8456
-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
-|--> tcp://127.0.0.1:9120
 |-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
 |-- tcp://100.94.248.64:5433
 |-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
 |--> tcp://127.0.0.1:5433
+|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+|-- tcp://100.94.248.64:8456
+|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+|--> tcp://127.0.0.1:9120
 
 https://ajinkya.tail32b205.ts.net:10000 (Funnel on)
 |-- / proxy http://127.0.0.1:8096
@@ -432,4 +441,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-11 22:30:06_
+_Last change recorded: 2026-12-11 22:40:13_
