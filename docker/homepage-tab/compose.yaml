@@ -1,0 +1,21 @@
+# Tablet command centre — separate Homepage instance for the Acer One 8 (4 GB RAM).
+#
+# Deliberately NOT reusing 192.168.29.106: the host has two LAN addresses
+# (eno1 .106, wlo1 .33) and the previous homepage-tab was removed in 6c4c2c1
+# because that hardcoded IP went stale. Binding 0.0.0.0 keeps it reachable on
+# whichever interface is up; exposure stays inside the LAN (no funnel, no serve).
+services:
+  homepage-tab:
+    image: ghcr.io/gethomepage/homepage:latest
+    container_name: homepage-tab
+    restart: unless-stopped
+    ports:
+      - "0.0.0.0:3031:3000"
+    environment:
+      HOMEPAGE_ALLOWED_HOSTS: "*"
+    volumes:
+      - ./config:/app/config
+      # read-only: the widgets only read container state
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    security_opt:
+      - no-new-privileges:true

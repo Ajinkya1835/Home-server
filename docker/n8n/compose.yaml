@@ -4,7 +4,8 @@ services:
     container_name: n8n
     restart: unless-stopped
     environment:
-      - N8N_SECURE_COOKIE=false
+      # served over HTTPS via tailscale serve :8445 — cookie must be Secure
+      - N8N_SECURE_COOKIE=true
       - TZ=Asia/Kolkata
       - GENERIC_TIMEZONE=Asia/Kolkata
       - N8N_EDITOR_BASE_URL=https://ajinkya.tail32b205.ts.net:8445

@@ -1,0 +1,58 @@
+---
+# Tablet command centre. Every href uses the Tailscale hostname so nothing
+# breaks when the LAN interface changes (eno1 .106 vs wlo1 .33). The tablet
+# reaches the box over Tailscale, not raw LAN ports.
+
+- Services:
+  - Immich:
+      icon: immich.png
+      href: https://ajinkya.tail32b205.ts.net:8444
+      description: Photos
+      server: homelab
+      container: immich_server
+  - Jellyfin:
+      icon: jellyfin.png
+      href: https://ajinkya.tail32b205.ts.net:10000
+      description: Movies
+      server: homelab
+      container: jellyfin
+  - Vaultwarden:
+      icon: vaultwarden.png
+      href: https://ajinkya.tail32b205.ts.net:8455
+      description: Passwords
+      server: homelab
+      container: vaultwarden
+  - n8n:
+      icon: n8n.png
+      href: https://ajinkya.tail32b205.ts.net:8445
+      description: Automations
+      server: homelab
+      container: n8n
+  - File Browser:
+      icon: filebrowser.png
+      href: https://ajinkya.tail32b205.ts.net:8451
+      description: Files
+      server: homelab
+      container: filebrowser
+  - Dozzle:
+      icon: dozzle.png
+      href: https://ajinkya.tail32b205.ts.net:8454
+      description: Logs
+      server: homelab
+      container: dozzle
+
+- Ops:
+  - Hermes:
+      icon: mdi-robot-outline
+      href: https://ajinkya.tail32b205.ts.net:8464
+      description: AI agent
+  - Netdata:
+      icon: netdata.png
+      href: https://ajinkya.tail32b205.ts.net:8461
+      description: Live metrics
+      server: homelab
+      container: netdata
+  - Full dashboard:
+      icon: mdi-monitor-dashboard
+      href: https://ajinkya.tail32b205.ts.net:8450
+      description: Desktop homepage
