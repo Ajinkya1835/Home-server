@@ -33,6 +33,7 @@ UUID=2761df04-6297-4f34-8333-9e58640a360c /mnt/backup ext4 defaults,nofail,x-sys
 
 ## Containers (name | image | image id)
 ```
+dashboard-caddy | caddy:2-alpine | 003a97808e78
 dashboard-glances | nicolargo/glances:latest-full | cba4ead5305e
 dashboard-homepage | ghcr.io/gethomepage/homepage:latest | 4bc3722255a9
 dozzle | amir20/dozzle:latest | 74600d62dd73
@@ -59,8 +60,9 @@ vaultwarden | vaultwarden/server:1.37.1 | ebdfe70701c6
 
 ## Container ports
 ```
-dashboard-glances | 0.0.0.0:61208->61208/tcp, [::]:61208->61208/tcp
-dashboard-homepage | 0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+dashboard-caddy | 
+dashboard-glances | 192.168.29.106:61208->61208/tcp
+dashboard-homepage | 
 dozzle | 127.0.0.1:8888->8080/tcp
 edge | 127.0.0.1:8480->80/tcp
 filebrowser | 127.0.0.1:8092->80/tcp
@@ -86,7 +88,7 @@ vaultwarden | 127.0.0.1:8081->80/tcp
 ## Compose stacks
 ```
 NAME                STATUS              CONFIG FILES
-dashboard           running(2)          /opt/dashboard/docker-compose.yml
+dashboard           running(3)          /opt/dashboard/docker-compose.yml
 dozzle              running(1)          /home/ajinkya/docker/dozzle/compose.yaml
 edge                running(1)          /home/ajinkya/docker/edge/compose.yaml
 filebrowser         running(1)          /home/ajinkya/docker/filebrowser/docker-compose.yml
@@ -129,8 +131,6 @@ VOLUME_NAME
 ## Listening ports
 ```
 tcp 0.0.0.0:22
-tcp 0.0.0.0:3000
-tcp 0.0.0.0:61208
 tcp 100.94.248.64:27017
 tcp 100.94.248.64%tailscale0:10000
 tcp 100.94.248.64%tailscale0:443
@@ -152,6 +152,7 @@ tcp 100.94.248.64%tailscale0:8463
 tcp 100.94.248.64%tailscale0:8464
 tcp 100.94.248.64%tailscale0:8465
 tcp 127.0.0.1:19999
+tcp 127.0.0.1:2019
 tcp 127.0.0.1:2283
 tcp 127.0.0.1:27017
 tcp 127.0.0.1:3030
@@ -169,10 +170,15 @@ tcp 127.0.0.1:8888
 tcp 127.0.0.1:9120
 tcp 127.0.0.53%lo:53
 tcp [::1]:445
+tcp 192.168.29.106:61208
 tcp 192.168.29.106:7681
+tcp 192.168.29.106:9001
+tcp 192.168.29.106:9002
+tcp 192.168.29.106:9003
+tcp 192.168.29.106:9004
+tcp 192.168.29.106:9005
 tcp [::]:22
-tcp [::]:3000
-tcp [::]:61208
+tcp *:3000
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:10000
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:35376
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:443
@@ -284,14 +290,14 @@ PATH=/usr/lib/sysstat:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 ```
 
 
-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
-|-- tcp://100.94.248.64:5433
-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
-|--> tcp://127.0.0.1:5433
 |-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
 |-- tcp://100.94.248.64:8456
 |-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
 |--> tcp://127.0.0.1:9120
+|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+|-- tcp://100.94.248.64:5433
+|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+|--> tcp://127.0.0.1:5433
 
 https://ajinkya.tail32b205.ts.net:10000 (Funnel on)
 |-- / proxy http://127.0.0.1:8096
@@ -426,4 +432,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-11 22:10:14_
+_Last change recorded: 2026-12-11 22:20:15_

@@ -2,6 +2,38 @@
 
 Auto-generated, newest first.
 
+## 2026-12-11 22:20:15
+```diff
++dashboard-caddy | caddy:2-alpine | 003a97808e78
+-dashboard-glances | 0.0.0.0:61208->61208/tcp, [::]:61208->61208/tcp
+-dashboard-homepage | 0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
++dashboard-caddy | 
++dashboard-glances | 192.168.29.106:61208->61208/tcp
++dashboard-homepage | 
+-dashboard           running(2)          /opt/dashboard/docker-compose.yml
++dashboard           running(3)          /opt/dashboard/docker-compose.yml
+-tcp 0.0.0.0:3000
+-tcp 0.0.0.0:61208
++tcp 127.0.0.1:2019
++tcp 192.168.29.106:61208
++tcp 192.168.29.106:9001
++tcp 192.168.29.106:9002
++tcp 192.168.29.106:9003
++tcp 192.168.29.106:9004
++tcp 192.168.29.106:9005
+-tcp [::]:3000
+-tcp [::]:61208
++tcp *:3000
+-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+-|-- tcp://100.94.248.64:5433
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+-|--> tcp://127.0.0.1:5433
++|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
++|-- tcp://100.94.248.64:5433
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
++|--> tcp://127.0.0.1:5433
+```
+
 ## 2026-12-11 22:10:14
 ```diff
 +dashboard-glances | nicolargo/glances:latest-full | cba4ead5305e
