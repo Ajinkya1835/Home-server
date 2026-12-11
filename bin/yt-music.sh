@@ -28,7 +28,7 @@ while true; do
     --download-archive "$ARCHIVE" --ignore-errors --no-overwrites \
     --retries 20 --fragment-retries 20 --extractor-retries 5 --retry-sleep 10 \
     --socket-timeout 30 --force-ipv4 \
-    -o "$DEST/%(playlist_title)s/%(artist,uploader)s - %(title)s.%(ext)s" \
+    -o "$DEST/%(playlist_title).100B/%(artist,uploader).80B - %(title).100B.%(ext)s" \
     "$URL"
   RC=$?
 
