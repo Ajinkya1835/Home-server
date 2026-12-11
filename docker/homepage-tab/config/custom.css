@@ -1,0 +1,71 @@
+/* Tablet command centre — 8" landscape, touch-first.
+   Keep every selector Homepage relies on; change values only.
+   Target: no internal scroll, large hit areas, readable at arm's length. */
+
+html, body, #page_container {
+  background: radial-gradient(ellipse at top, #1a2333 0%, #0b1020 55%, #05070f 100%) !important;
+  background-attachment: fixed !important;
+}
+
+/* Card surfaces — translucent, high contrast against the dark ground */
+.service-card, .information-widget {
+  background: rgba(18, 26, 42, 0.72) !important;
+  border: 1px solid rgba(90, 130, 200, 0.18) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35) !important;
+  backdrop-filter: blur(8px);
+}
+
+/* Touch targets: nothing smaller than ~56px tall */
+.service-card {
+  min-height: 92px !important;
+  padding: 14px !important;
+}
+.service-card .service-name,
+.service-card [class*="service-name"] {
+  font-size: 0.95rem !important;
+  font-weight: 600 !important;
+}
+.service-card .service-description,
+.service-card [class*="service-description"] {
+  font-size: 0.72rem !important;
+  opacity: 0.7;
+}
+
+/* Group headers — flat, uppercase, quiet */
+h2, .service-group-name {
+  font-size: 0.72rem !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  opacity: 0.55;
+  margin: 6px 0 10px !important;
+}
+
+/* Info widgets across the top: clock + resources should read from 2m away */
+.information-widget-greeting, .information-widget-datetime, .information-widget-resource {
+  font-size: 1.05rem !important;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Status dots: bigger, no glow spam */
+.service-card [class*="status"] {
+  width: 10px !important;
+  height: 10px !important;
+}
+
+/* Landscape tablet — 2 columns of cards, generous gutters */
+@media (min-width: 900px) and (max-width: 1400px) {
+  #page_container { padding: 10px 14px !important; }
+  .service-card { min-height: 100px !important; }
+}
+
+/* Portrait / narrow fallback — single column, still touch-safe */
+@media (max-width: 899px) {
+  #page_container { padding: 8px !important; }
+  .service-card { min-height: 84px !important; }
+}
+
+/* Respect reduced motion — battery matters on a 4 GB tablet */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

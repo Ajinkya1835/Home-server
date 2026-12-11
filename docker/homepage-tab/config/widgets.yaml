@@ -1,18 +1,23 @@
 ---
 # Large, touch-first info widgets for an 8" landscape screen.
-- clock:
+# NOTE: the clock widget renders "Missing" on homepage 2.10.0 (verified) —
+# greeting is the known-working alternative on this version.
+- greeting:
     text_size: 3xl
-    format:
-      timeStyle: short
-      dateStyle: short
+    text: Command Centre
 
 - resources:
     label: Server
     cpu: true
     memory: true
+    cputemp: true
     uptime: true
-    disk: /
+    units: metric
     refresh: 10000
+
+- resources:
+    label: Backup
+    disk: /mnt/backup
 
 - search:
     provider: duckduckgo

@@ -17,5 +17,8 @@ services:
       - ./config:/app/config
       # read-only: the widgets only read container state
       - /var/run/docker.sock:/var/run/docker.sock:ro
+      # so the Backup disk widget reports real numbers, not "-"
+      - /mnt/backup:/mnt/backup:ro
+      - /mnt/hdd1:/mnt/hdd1:ro
     security_opt:
       - no-new-privileges:true
