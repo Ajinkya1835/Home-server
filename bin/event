@@ -1,9 +1,10 @@
 #!/bin/bash
 # event TITLE MESSAGE [priority] [category]
-# Server-side event sink. Three outputs:
+# Server-side event sink. Two outputs:
 #   1. ~/alerts.log              - human line, visible in Dozzle
-#   2. /tmp/homelab-events.jsonl - JSON spool the Hermes cron reads
-#   3. ntfy topic                - push to phone/tablet (best-effort, never blocks)
+#   2. /tmp/homelab-events.jsonl - JSON spool the Hermes cron reads (-> Telegram)
+# The ntfy push path was removed 2026-12-12 at the user's request; the 4th arg
+# is still accepted so existing callers keep working.
 T="${1:-alert}"; M="${2:-}"; P="${3:-default}"; C="${4:-alerts}"
 H=${EVENT_HOME:-$HOME}
 SPOOL=${EVENT_SPOOL:-/tmp/homelab-events.jsonl}
@@ -12,45 +13,19 @@ mkdir -p "$(dirname "$SPOOL")" 2>/dev/null
 chmod 666 "$SPOOL" 2>/dev/null || true
 echo "$(date '+%F %T') [$P] $T - $M" >> "$H/alerts.log"
 
-python3 - "$P" "$T" "$M" "$SPOOL" <<'PY' 2>/dev/null || true
+python3 - "$P" "$T" "$M" "$SPOOL" "$C" <<'PY' 2>/dev/null || true
 import datetime, json, sys
-prio, title, msg, spool = sys.argv[1:5]
+prio, title, msg, spool, cat = sys.argv[1:6]
 line = {
     "ts": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
     "priority": prio,
     "title": title,
     "message": msg,
+    "category": cat,
     "host": "ajinkya",
 }
 with open(spool, "a", encoding="utf-8") as f:
     f.write(json.dumps(line) + "\n")
 PY
-
-# --- ntfy push (non-fatal: an alert path must never break its caller) ---------
-case "$C" in
-  critical) TOPIC=homelab-critical ;;
-  storage)  TOPIC=homelab-storage ;;
-  docker)   TOPIC=homelab-docker ;;
-  backup)   TOPIC=homelab-backup ;;
-  *)        TOPIC=homelab-alerts ;;
-esac
-
-case "$P" in
-  urgent|high|max) PRI=4 ;;
-  low|min)         PRI=2 ;;
-  *)               PRI=3 ;;
-esac
-
-if [ -r "$H/ntfy-alerts.pw" ]; then
-  APW=$(cat "$H/ntfy-alerts.pw" 2>/dev/null)
-  if [ -n "$APW" ]; then
-    curl -s -m 8 -o /dev/null \
-      -u "alerts:$APW" \
-      -H "Title: $T" \
-      -H "Priority: $PRI" \
-      --data-binary "$M" \
-      "http://127.0.0.1:8095/$TOPIC" 2>/dev/null || true
-  fi
-fi
 
 exit 0

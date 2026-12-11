@@ -54,12 +54,6 @@
         description: Postgres admin
         server: homelab
         container: pgadmin
-    - ntfy:
-        icon: ntfy.png
-        href: https://ajinkya.tail32b205.ts.net:8095
-        description: Notifications
-        server: homelab
-        container: ntfy
 
 - Ops:
     - Netdata:
@@ -153,12 +147,6 @@
         description: mongo
         server: homelab
         container: mongo
-    - ntfy:
-        icon: ntfy.png
-        description: Alerts
-        server: homelab
-        container: ntfy
-
 - Architecture:
     - Architecture Map:
         icon: mdi-graph-outline
