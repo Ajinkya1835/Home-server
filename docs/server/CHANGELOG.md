@@ -2,6 +2,19 @@
 
 Auto-generated, newest first.
 
+## 2026-12-11 22:10:14
+```diff
++dashboard-glances | nicolargo/glances:latest-full | cba4ead5305e
++dashboard-homepage | ghcr.io/gethomepage/homepage:latest | 4bc3722255a9
++dashboard-glances | 0.0.0.0:61208->61208/tcp, [::]:61208->61208/tcp
++dashboard-homepage | 0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
++dashboard           running(2)          /opt/dashboard/docker-compose.yml
++tcp 0.0.0.0:3000
++tcp 0.0.0.0:61208
++tcp [::]:3000
++tcp [::]:61208
+```
+
 ## 2026-12-11 22:00:05
 ```diff
 -- Installed packages: 1819
