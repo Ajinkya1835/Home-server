@@ -2,6 +2,42 @@
 
 Auto-generated, newest first.
 
+## 2026-12-11 23:40:10
+```diff
+-hermes-848e7779 | nousresearch/hermes-sandbox:desktop | c7d8607d076f
+-portainer | portainer/portainer-ce:latest | 5f9b4bda5582
+-dashboard-glances | 192.168.29.106:61208->61208/tcp, 61209/tcp
++dashboard-glances | 
+-hermes-848e7779 | 
+-portainer | 
+-dashboard           running(3)          /opt/dashboard/docker-compose.yml
++dashboard           exited(3)           /opt/dashboard/docker-compose.yml
+-55a6db4dbd8ebad3190433a1ffae9ecd5a74d5f86455573a57b5ae0ce6a81fa6
+-aef07fe723e4f9e8c7751ab626efd004a55cfb23c63a4536660608645d005316
+-d3adf3f78184a9e0c86ea539ebbb5f29a07e21d1c09781a881a7f1ea98da2b4a
+-extras_kuma-data
+-extras_scrutiny-config
+-extras_scrutiny-db
+-portainer_data
+-VOLUME_NAME
+-tcp 127.0.0.1:2019
+-tcp 192.168.29.106:61208
+-tcp 192.168.29.106:9001
+-tcp 192.168.29.106:9002
+-tcp 192.168.29.106:9003
+-tcp 192.168.29.106:9004
+-tcp 192.168.29.106:9005
+-tcp *:3000
+-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+-|-- tcp://100.94.248.64:8456
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+-|--> tcp://127.0.0.1:9120
++|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
++|-- tcp://100.94.248.64:8456
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
++|--> tcp://127.0.0.1:9120
+```
+
 ## 2026-12-11 23:30:07
 ```diff
 -mongo | 100.94.248.64:27017->27017/tcp, 127.0.0.1:27017->27017/tcp

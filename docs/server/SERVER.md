@@ -41,7 +41,6 @@ dozzle | amir20/dozzle:latest | 74600d62dd73
 edge | nginx:alpine | 7fc0fb4af7bf
 filebrowser | filebrowser/filebrowser:latest | a469ea076d4a
 graphs | nginx:alpine | 7fc0fb4af7bf
-hermes-848e7779 | nousresearch/hermes-sandbox:desktop | c7d8607d076f
 homepage | ghcr.io/gethomepage/homepage:latest | 019d8f063a72
 homepage-tab | ghcr.io/gethomepage/homepage:latest | 4bc3722255a9
 immich_postgres | ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0@bcf63357191b | sha256:bcf63357191b76a916ae5eb93464d65c07511da41e3bf7a8416db519b40b1c23
@@ -55,7 +54,6 @@ netdata | netdata/netdata:stable | 2da510023297
 ntfy | binwiederhier/ntfy:latest | 921f9adcb868
 pgadmin | dpage/pgadmin4:9.19.0 | 3591b3d02910
 pg_vendor | postgres:16-alpine | f2f98726820d
-portainer | portainer/portainer-ce:latest | 5f9b4bda5582
 scrutiny | ghcr.io/analogj/scrutiny:latest-omnibus | 90062edac57a
 serverlog | alpine | be2656061b53
 tabstatus | python:3-alpine | a0f2e268f2ce
@@ -65,13 +63,12 @@ vaultwarden | vaultwarden/server:1.37.1 | ebdfe70701c6
 ## Container ports
 ```
 dashboard-caddy | 
-dashboard-glances | 192.168.29.106:61208->61208/tcp, 61209/tcp
+dashboard-glances | 
 dashboard-homepage | 
 dozzle | 127.0.0.1:8888->8080/tcp
 edge | 127.0.0.1:8480->80/tcp
 filebrowser | 127.0.0.1:8092->80/tcp
 graphs | 127.0.0.1:8462->80/tcp
-hermes-848e7779 | 
 homepage | 127.0.0.1:3030->3000/tcp
 homepage-tab | 0.0.0.0:3031->3000/tcp
 immich_postgres | 5432/tcp
@@ -85,7 +82,6 @@ netdata | 127.0.0.1:19999->19999/tcp
 ntfy | 
 pgadmin | 443/tcp, 127.0.0.1:8465->80/tcp
 pg_vendor | 127.0.0.1:5433->5432/tcp
-portainer | 
 scrutiny | 127.0.0.1:8085->8080/tcp
 serverlog | 
 tabstatus | 127.0.0.1:8090->8080/tcp
@@ -95,7 +91,7 @@ vaultwarden | 127.0.0.1:8081->80/tcp
 ## Compose stacks
 ```
 NAME                STATUS              CONFIG FILES
-dashboard           running(3)          /opt/dashboard/docker-compose.yml
+dashboard           exited(3)           /opt/dashboard/docker-compose.yml
 dozzle              running(1)          /home/ajinkya/docker/dozzle/compose.yaml
 edge                running(1)          /home/ajinkya/docker/edge/compose.yaml
 extras              created(2)          /opt/dashboard/extras/docker-compose.yml
@@ -119,16 +115,10 @@ vaultwarden         running(1)          /home/ajinkya/docker/vaultwarden/compose
 ```
 30ced274e523c7274cb35b6abe4299de539e0becd6432002aa2cc09ccf8a3b91
 4a5b471eed077d3561b883057fcc482f46f55521fa657c1f924b3cd8f741ba6c
-55a6db4dbd8ebad3190433a1ffae9ecd5a74d5f86455573a57b5ae0ce6a81fa6
 6b885692fa14b1fc7d224dbca86b954cf36fa0c67a589d75e9c402081201e440
 9e3f3daae2b77296794ed0c08c50d9085ef5fa02b816bf072ae9076f4d4a65e5
-aef07fe723e4f9e8c7751ab626efd004a55cfb23c63a4536660608645d005316
 ce72a1888cbc2aa0fa70847e88b4fc60242cb06a2f65f225b24710ee76b9a3ae
-d3adf3f78184a9e0c86ea539ebbb5f29a07e21d1c09781a881a7f1ea98da2b4a
-extras_kuma-data
 extras_ntfy-data
-extras_scrutiny-config
-extras_scrutiny-db
 ff0a8798e51f81ee5187ce934a1d3bf1790e49efd1c27eef2a387df4ee3cba4b
 immich_model-cache
 n8n_n8n_data
@@ -137,8 +127,6 @@ netdata_netdataconfig
 netdata_netdatalib
 pgadmin_pgadmin_data
 pgvendor_pgdata
-portainer_data
-VOLUME_NAME
 ```
 
 ## Listening ports
@@ -163,7 +151,6 @@ tcp 100.94.248.64%tailscale0:8463
 tcp 100.94.248.64%tailscale0:8464
 tcp 100.94.248.64%tailscale0:8465
 tcp 127.0.0.1:19999
-tcp 127.0.0.1:2019
 tcp 127.0.0.1:2283
 tcp 127.0.0.1:27017
 tcp 127.0.0.1:3030
@@ -183,15 +170,8 @@ tcp 127.0.0.1:8888
 tcp 127.0.0.1:9120
 tcp 127.0.0.53%lo:53
 tcp [::1]:445
-tcp 192.168.29.106:61208
 tcp 192.168.29.106:7681
-tcp 192.168.29.106:9001
-tcp 192.168.29.106:9002
-tcp 192.168.29.106:9003
-tcp 192.168.29.106:9004
-tcp 192.168.29.106:9005
 tcp [::]:22
-tcp *:3000
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:35376
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:443
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:5433
@@ -301,14 +281,14 @@ PATH=/usr/lib/sysstat:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 ```
 
 
-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
-|-- tcp://100.94.248.64:8456
-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
-|--> tcp://127.0.0.1:9120
 |-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
 |-- tcp://100.94.248.64:5433
 |-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
 |--> tcp://127.0.0.1:5433
+|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+|-- tcp://100.94.248.64:8456
+|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+|--> tcp://127.0.0.1:9120
 
 https://ajinkya.tail32b205.ts.net (Funnel on)
 |-- / proxy http://127.0.0.1:8480
@@ -439,4 +419,4 @@ aaa415ab4b0f /home/ajinkya/docker/pgadmin/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-11 23:30:07_
+_Last change recorded: 2026-12-11 23:40:10_
