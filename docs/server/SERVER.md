@@ -20,6 +20,7 @@ sda    238.5G CONSISTENT SSD S7 256GB
 └─sda2   238G                         ext4        /
 sdb    465.8G Tech                    crypto_LUKS 
 └─hdd1 465.7G                         ext4        /mnt/hdd1
+sdc    931.5G EURX-63FH1Y0            ext4        
 ```
 
 ## Mounts (fstab)
@@ -42,6 +43,7 @@ filebrowser | filebrowser/filebrowser:latest | a469ea076d4a
 graphs | nginx:alpine | 7fc0fb4af7bf
 hermes-848e7779 | nousresearch/hermes-sandbox:desktop | c7d8607d076f
 homepage | ghcr.io/gethomepage/homepage:latest | 019d8f063a72
+homepage-tab | ghcr.io/gethomepage/homepage:latest | 4bc3722255a9
 immich_postgres | ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0@bcf63357191b | sha256:bcf63357191b76a916ae5eb93464d65c07511da41e3bf7a8416db519b40b1c23
 immich_redis | docker.io/valkey/valkey:9@4963247afc4c | sha256:4963247afc4cd33c7d3b2d2816b9f7f8eeebab148d29056c2ca4d7cbc966f2d9
 immich_server | ghcr.io/immich-app/immich-server:v3 | fc880c1bf665
@@ -71,6 +73,7 @@ filebrowser | 127.0.0.1:8092->80/tcp
 graphs | 127.0.0.1:8462->80/tcp
 hermes-848e7779 | 
 homepage | 127.0.0.1:3030->3000/tcp
+homepage-tab | 0.0.0.0:3031->3000/tcp
 immich_postgres | 5432/tcp
 immich_redis | 6379/tcp
 immich_server | 127.0.0.1:2283->2283/tcp
@@ -99,6 +102,7 @@ extras              created(2)          /opt/dashboard/extras/docker-compose.yml
 filebrowser         running(1)          /home/ajinkya/docker/filebrowser/docker-compose.yml
 graphs              running(1)          /home/ajinkya/docker/graphs/docker-compose.yml
 homepage            running(1)          /home/ajinkya/docker/homepage/compose.yaml
+homepage-tab        running(1)          /home/ajinkya/docker/homepage-tab/compose.yaml
 immich              running(3)          /home/ajinkya/docker/immich/compose.yaml
 jellyfin            exited(1)           /home/ajinkya/Home-server/docker/jellyfin/compose.yaml,/home/ajinkya/Home-server/docker/jellyfin/compose.override.yaml
 mongo               running(1)          /home/ajinkya/docker/mongo/compose.yaml
@@ -140,6 +144,7 @@ VOLUME_NAME
 ## Listening ports
 ```
 tcp 0.0.0.0:22
+tcp 0.0.0.0:3031
 tcp 100.94.248.64:27017
 tcp 100.94.248.64%tailscale0:443
 tcp 100.94.248.64%tailscale0:5433
@@ -404,7 +409,8 @@ b6fa9dae4b18 /home/ajinkya/bin/fullcheck.sh
 5746da486c82 /home/ajinkya/bin/music-english
 5e5096f49d92 /home/ajinkya/bin/music-hindi
 8867629b8db8 /home/ajinkya/bin/notify.bak-2026-11-17-2333
-63dd8b7e587c /home/ajinkya/bin/ntfy-send
+931a34865e37 /home/ajinkya/bin/ntfy-send
+63dd8b7e587c /home/ajinkya/bin/ntfy-send.bak-2026-12-11
 14d87c201b7d /home/ajinkya/bin/ntfy-send.orig
 e41a1ac09045 /home/ajinkya/bin/server-doc
 4fc4c495ac8c /home/ajinkya/bin/server-snapshot
@@ -416,8 +422,9 @@ f512666acfc4 /home/ajinkya/bin/watchdog
 cde75582fdfe /home/ajinkya/docker/dozzle/compose.yaml
 dc501dcbc105 /home/ajinkya/docker/edge/compose.yaml
 1aebff3450ae /home/ajinkya/docker/homepage/compose.yaml
+f72b8f490c94 /home/ajinkya/docker/homepage-tab/compose.yaml
 574ff774b593 /home/ajinkya/docker/immich/compose.yaml
-3f23bbe751fc /home/ajinkya/docker/jellyfin/compose.override.yaml
+60de116c760b /home/ajinkya/docker/jellyfin/compose.override.yaml
 6c5c196681b8 /home/ajinkya/docker/jellyfin/compose.yaml
 dd517b1dd9fd /home/ajinkya/docker/mongo/compose.yaml
 e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
@@ -431,4 +438,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-11 23:00:14_
+_Last change recorded: 2026-12-11 23:10:05_

@@ -2,6 +2,21 @@
 
 Auto-generated, newest first.
 
+## 2026-12-11 23:10:05
+```diff
++sdc    931.5G EURX-63FH1Y0            ext4        
++homepage-tab | ghcr.io/gethomepage/homepage:latest | 4bc3722255a9
++homepage-tab | 0.0.0.0:3031->3000/tcp
++homepage-tab        running(1)          /home/ajinkya/docker/homepage-tab/compose.yaml
++tcp 0.0.0.0:3031
+-63dd8b7e587c /home/ajinkya/bin/ntfy-send
++931a34865e37 /home/ajinkya/bin/ntfy-send
++63dd8b7e587c /home/ajinkya/bin/ntfy-send.bak-2026-12-11
++f72b8f490c94 /home/ajinkya/docker/homepage-tab/compose.yaml
+-3f23bbe751fc /home/ajinkya/docker/jellyfin/compose.override.yaml
++60de116c760b /home/ajinkya/docker/jellyfin/compose.override.yaml
+```
+
 ## 2026-12-11 23:00:14
 ```diff
 -tcp 100.94.248.64%tailscale0:10000
