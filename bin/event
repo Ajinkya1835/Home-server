@@ -1,9 +1,10 @@
 #!/bin/bash
-# event TITLE MESSAGE [priority]
-# Server-side event sink. Writes a human line to ~/alerts.log (visible in Dozzle) and appends
-# a JSON line to the shared spool the Hermes cron job reads and forwards to Telegram.
-# Replaces the old ~/bin/notify (no ntfy, no GitHub issues, no tokens on the host).
-T="${1:-alert}"; M="${2:-}"; P="${3:-default}"
+# event TITLE MESSAGE [priority] [category]
+# Server-side event sink. Three outputs:
+#   1. ~/alerts.log              - human line, visible in Dozzle
+#   2. /tmp/homelab-events.jsonl - JSON spool the Hermes cron reads
+#   3. ntfy topic                - push to phone/tablet (best-effort, never blocks)
+T="${1:-alert}"; M="${2:-}"; P="${3:-default}"; C="${4:-alerts}"
 H=${EVENT_HOME:-$HOME}
 SPOOL=${EVENT_SPOOL:-/tmp/homelab-events.jsonl}
 
@@ -24,4 +25,32 @@ line = {
 with open(spool, "a", encoding="utf-8") as f:
     f.write(json.dumps(line) + "\n")
 PY
+
+# --- ntfy push (non-fatal: an alert path must never break its caller) ---------
+case "$C" in
+  critical) TOPIC=homelab-critical ;;
+  storage)  TOPIC=homelab-storage ;;
+  docker)   TOPIC=homelab-docker ;;
+  backup)   TOPIC=homelab-backup ;;
+  *)        TOPIC=homelab-alerts ;;
+esac
+
+case "$P" in
+  urgent|high|max) PRI=4 ;;
+  low|min)         PRI=2 ;;
+  *)               PRI=3 ;;
+esac
+
+if [ -r "$H/ntfy-alerts.pw" ]; then
+  APW=$(cat "$H/ntfy-alerts.pw" 2>/dev/null)
+  if [ -n "$APW" ]; then
+    curl -s -m 8 -o /dev/null \
+      -u "alerts:$APW" \
+      -H "Title: $T" \
+      -H "Priority: $PRI" \
+      --data-binary "$M" \
+      "http://127.0.0.1:8095/$TOPIC" 2>/dev/null || true
+  fi
+fi
+
 exit 0
