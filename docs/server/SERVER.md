@@ -20,7 +20,6 @@ sda    238.5G CONSISTENT SSD S7 256GB
 └─sda2   238G                         ext4        /
 sdb    465.8G Tech                    crypto_LUKS 
 └─hdd1 465.7G                         ext4        /mnt/hdd1
-sdc    931.5G EURX-63FH1Y0            ext4        /mnt/backup
 ```
 
 ## Mounts (fstab)
@@ -67,14 +66,14 @@ homepage | 127.0.0.1:3030->3000/tcp
 immich_postgres | 5432/tcp
 immich_redis | 6379/tcp
 immich_server | 127.0.0.1:2283->2283/tcp
-jellyfin | 127.0.0.1:8096->8096/tcp
+jellyfin | 
 mongo | 100.94.248.64:27017->27017/tcp, 127.0.0.1:27017->27017/tcp
 n8n | 127.0.0.1:5678->5678/tcp
 netdata | 127.0.0.1:19999->19999/tcp
 pgadmin | 443/tcp, 127.0.0.1:8465->80/tcp
 pg_vendor | 127.0.0.1:5433->5432/tcp
 portainer | 
-scrutiny | 127.0.0.1:8085->8080/tcp
+scrutiny | 
 serverlog | 
 tabstatus | 127.0.0.1:8090->8080/tcp
 vaultwarden | 127.0.0.1:8081->80/tcp
@@ -89,13 +88,13 @@ filebrowser         running(1)          /home/ajinkya/docker/filebrowser/docker-
 graphs              running(1)          /home/ajinkya/docker/graphs/docker-compose.yml
 homepage            running(1)          /home/ajinkya/docker/homepage/compose.yaml
 immich              running(3)          /home/ajinkya/docker/immich/compose.yaml
-jellyfin            running(1)          /home/ajinkya/Home-server/docker/jellyfin/compose.yaml,/home/ajinkya/Home-server/docker/jellyfin/compose.override.yaml
+jellyfin            exited(1)           /home/ajinkya/Home-server/docker/jellyfin/compose.yaml,/home/ajinkya/Home-server/docker/jellyfin/compose.override.yaml
 mongo               running(1)          /home/ajinkya/docker/mongo/compose.yaml
 n8n                 running(1)          /home/ajinkya/docker/n8n/compose.yaml
 netdata             running(1)          /home/ajinkya/docker/netdata/compose.yaml
 pgadmin             running(1)          /home/ajinkya/docker/pgadmin/compose.yaml
 pgvendor            running(1)          /home/ajinkya/docker/pgvendor/compose.yaml
-scrutiny            running(1)          /home/ajinkya/docker/scrutiny/docker-compose.yml
+scrutiny            exited(1)           /home/ajinkya/docker/scrutiny/docker-compose.yml
 tabstatus           running(1)          /home/ajinkya/docker/tabstatus/compose.yaml
 vaultwarden         running(1)          /home/ajinkya/docker/vaultwarden/compose.yaml
 ```
@@ -154,10 +153,8 @@ tcp 127.0.0.1:5433
 tcp 127.0.0.1:5678
 tcp 127.0.0.1:6080
 tcp 127.0.0.1:8081
-tcp 127.0.0.1:8085
 tcp 127.0.0.1:8090
 tcp 127.0.0.1:8092
-tcp 127.0.0.1:8096
 tcp 127.0.0.1:8462
 tcp 127.0.0.1:8465
 tcp 127.0.0.1:8480
@@ -418,4 +415,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-11 06:40:10_
+_Last change recorded: 2026-12-11 20:50:11_
