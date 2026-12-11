@@ -2,6 +2,35 @@
 
 Auto-generated, newest first.
 
+## 2026-12-12 00:00:07
+```diff
+-ntfy | 
++ntfy | 127.0.0.1:8095->80/tcp
+-extras              created(2)          /opt/dashboard/extras/docker-compose.yml
++extras              created(1)          /opt/dashboard/extras/docker-compose.yml
++ntfy                running(1)          /home/ajinkya/docker/ntfy/compose.yaml
++ntfy_ntfy-cache
++ntfy_ntfy-data
++tcp 100.94.248.64%tailscale0:8095
++tcp 127.0.0.1:8095
++tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8095
+-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+-|-- tcp://100.94.248.64:5433
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+-|--> tcp://127.0.0.1:5433
++|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
++|-- tcp://100.94.248.64:5433
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
++|--> tcp://127.0.0.1:5433
++https://ajinkya.tail32b205.ts.net:8095 (tailnet only)
++|-- / proxy http://127.0.0.1:8095
++
+-8dfa0982b54f /home/ajinkya/bin/event
++1dbcdf5f2abd /home/ajinkya/bin/event
++8dfa0982b54f /home/ajinkya/bin/event.bak-2026-12-11-2354
++aafdb431fc18 /home/ajinkya/docker/ntfy/compose.yaml
+```
+
 ## 2026-12-11 23:50:19
 ```diff
 -x11vnc.service

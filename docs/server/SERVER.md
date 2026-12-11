@@ -79,7 +79,7 @@ jellyfin | 127.0.0.1:8096->8096/tcp
 mongo | 127.0.0.1:27017->27017/tcp
 n8n | 127.0.0.1:5678->5678/tcp
 netdata | 127.0.0.1:19999->19999/tcp
-ntfy | 
+ntfy | 127.0.0.1:8095->80/tcp
 pgadmin | 443/tcp, 127.0.0.1:8465->80/tcp
 pg_vendor | 127.0.0.1:5433->5432/tcp
 scrutiny | 127.0.0.1:8085->8080/tcp
@@ -94,7 +94,7 @@ NAME                STATUS              CONFIG FILES
 dashboard           exited(3)           /opt/dashboard/docker-compose.yml
 dozzle              running(1)          /home/ajinkya/docker/dozzle/compose.yaml
 edge                running(1)          /home/ajinkya/docker/edge/compose.yaml
-extras              created(2)          /opt/dashboard/extras/docker-compose.yml
+extras              created(1)          /opt/dashboard/extras/docker-compose.yml
 filebrowser         running(1)          /home/ajinkya/docker/filebrowser/docker-compose.yml
 graphs              running(1)          /home/ajinkya/docker/graphs/docker-compose.yml
 homepage            running(1)          /home/ajinkya/docker/homepage/compose.yaml
@@ -104,6 +104,7 @@ jellyfin            running(1)          /home/ajinkya/Home-server/docker/jellyfi
 mongo               running(1)          /home/ajinkya/docker/mongo/compose.yaml
 n8n                 running(1)          /home/ajinkya/docker/n8n/compose.yaml
 netdata             running(1)          /home/ajinkya/docker/netdata/compose.yaml
+ntfy                running(1)          /home/ajinkya/docker/ntfy/compose.yaml
 pgadmin             running(1)          /home/ajinkya/docker/pgadmin/compose.yaml
 pgvendor            running(1)          /home/ajinkya/docker/pgvendor/compose.yaml
 scrutiny            running(1)          /home/ajinkya/docker/scrutiny/docker-compose.yml
@@ -125,6 +126,8 @@ n8n_n8n_data
 netdata_netdatacache
 netdata_netdataconfig
 netdata_netdatalib
+ntfy_ntfy-cache
+ntfy_ntfy-data
 pgadmin_pgadmin_data
 pgvendor_pgdata
 ```
@@ -136,6 +139,7 @@ tcp 0.0.0.0:3031
 tcp 100.94.248.64%tailscale0:443
 tcp 100.94.248.64%tailscale0:5433
 tcp 100.94.248.64%tailscale0:61581
+tcp 100.94.248.64%tailscale0:8095
 tcp 100.94.248.64%tailscale0:8444
 tcp 100.94.248.64%tailscale0:8445
 tcp 100.94.248.64%tailscale0:8450
@@ -162,6 +166,7 @@ tcp 127.0.0.1:8081
 tcp 127.0.0.1:8085
 tcp 127.0.0.1:8090
 tcp 127.0.0.1:8092
+tcp 127.0.0.1:8095
 tcp 127.0.0.1:8096
 tcp 127.0.0.1:8462
 tcp 127.0.0.1:8465
@@ -175,6 +180,7 @@ tcp [::]:22
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:35376
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:443
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:5433
+tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8095
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8444
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8445
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8450
@@ -280,17 +286,20 @@ PATH=/usr/lib/sysstat:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 ```
 
 
-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
-|-- tcp://100.94.248.64:5433
-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
-|--> tcp://127.0.0.1:5433
 |-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
 |-- tcp://100.94.248.64:8456
 |-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
 |--> tcp://127.0.0.1:9120
+|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+|-- tcp://100.94.248.64:5433
+|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+|--> tcp://127.0.0.1:5433
 
 https://ajinkya.tail32b205.ts.net (Funnel on)
 |-- / proxy http://127.0.0.1:8480
+
+https://ajinkya.tail32b205.ts.net:8095 (tailnet only)
+|-- / proxy http://127.0.0.1:8095
 
 https://ajinkya.tail32b205.ts.net:8444 (tailnet only)
 |-- / proxy http://127.0.0.1:2283
@@ -383,7 +392,8 @@ f3acefebfbb6 /home/ajinkya/bin/deploy
 3168e5e0d08b /home/ajinkya/bin/deploy.bak-2026-11-17-2333
 447b7ba6c174 /home/ajinkya/bin/deployments-sync
 afdaddc01d1e /home/ajinkya/bin/deploy.old
-8dfa0982b54f /home/ajinkya/bin/event
+1dbcdf5f2abd /home/ajinkya/bin/event
+8dfa0982b54f /home/ajinkya/bin/event.bak-2026-12-11-2354
 b6fa9dae4b18 /home/ajinkya/bin/fullcheck.sh
 36cafc2e5c72 /home/ajinkya/bin/hevy-sync
 5746da486c82 /home/ajinkya/bin/music-english
@@ -410,6 +420,7 @@ dc501dcbc105 /home/ajinkya/docker/edge/compose.yaml
 6b8218c098c1 /home/ajinkya/docker/mongo/compose.yaml
 de8ff2fe8a6d /home/ajinkya/docker/n8n/compose.yaml
 177ca1d00e00 /home/ajinkya/docker/netdata/compose.yaml
+aafdb431fc18 /home/ajinkya/docker/ntfy/compose.yaml
 aaa415ab4b0f /home/ajinkya/docker/pgadmin/compose.yaml
 1938fdea9069 /home/ajinkya/docker/pgvendor/compose.yaml
 20f90fb20d49 /home/ajinkya/docker/tabstatus/compose.yaml
@@ -419,4 +430,4 @@ aaa415ab4b0f /home/ajinkya/docker/pgadmin/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-11 23:50:19_
+_Last change recorded: 2026-12-12 00:00:07_
