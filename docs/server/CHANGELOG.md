@@ -2,6 +2,48 @@
 
 Auto-generated, newest first.
 
+## 2026-12-11 06:20:13
+```diff
+pkg -cups	2.4.1op1-1ubuntu4.23
+pkg +cups	2.4.1op1-1ubuntu4.24
+pkg -cups-bsd	2.4.1op1-1ubuntu4.23
+pkg -cups-client	2.4.1op1-1ubuntu4.23
+pkg -cups-common	2.4.1op1-1ubuntu4.23
+pkg -cups-core-drivers	2.4.1op1-1ubuntu4.23
+pkg -cups-daemon	2.4.1op1-1ubuntu4.23
+pkg +cups-bsd	2.4.1op1-1ubuntu4.24
+pkg +cups-client	2.4.1op1-1ubuntu4.24
+pkg +cups-common	2.4.1op1-1ubuntu4.24
+pkg +cups-core-drivers	2.4.1op1-1ubuntu4.24
+pkg +cups-daemon	2.4.1op1-1ubuntu4.24
+pkg -cups-ipp-utils	2.4.1op1-1ubuntu4.23
+pkg +cups-ipp-utils	2.4.1op1-1ubuntu4.24
+pkg -cups-ppdc	2.4.1op1-1ubuntu4.23
+pkg -cups-server-common	2.4.1op1-1ubuntu4.23
+pkg +cups-ppdc	2.4.1op1-1ubuntu4.24
+pkg +cups-server-common	2.4.1op1-1ubuntu4.24
+pkg -jq	1.6-2.1ubuntu3.3
+pkg +jq	1.6-2.1ubuntu3.4
+pkg -libcups2:amd64	2.4.1op1-1ubuntu4.23
+pkg +libcups2:amd64	2.4.1op1-1ubuntu4.24
+pkg -libcupsimage2:amd64	2.4.1op1-1ubuntu4.23
+pkg +libcupsimage2:amd64	2.4.1op1-1ubuntu4.24
+pkg -libdjvulibre21:amd64	3.5.28-2ubuntu0.22.04.2
+pkg -libdjvulibre-text	3.5.28-2ubuntu0.22.04.2
+pkg +libdjvulibre21:amd64	3.5.28-2ubuntu0.22.04.3
+pkg +libdjvulibre-text	3.5.28-2ubuntu0.22.04.3
+pkg -libjq1:amd64	1.6-2.1ubuntu3.3
+pkg +libjq1:amd64	1.6-2.1ubuntu3.4
+pkg -libxi6:amd64	2:1.8-1ubuntu0.1
+pkg +libxi6:amd64	2:1.8-1ubuntu0.2
+pkg -patch	2.7.6-7build2
+pkg +patch	2.7.6-7ubuntu0.22.04.1
+pkg -rsyslog	8.2112.0-2ubuntu2.7
+pkg +rsyslog	8.2112.0-2ubuntu2.8
+pkg -tar	1.34+dfsg-1ubuntu0.1.22.04.6
+pkg +tar	1.34+dfsg-1ubuntu0.1.22.04.7
+```
+
 ## 2026-12-11 06:10:04
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
