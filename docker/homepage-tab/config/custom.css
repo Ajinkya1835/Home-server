@@ -1,6 +1,6 @@
 /* Tablet command centre — 8" landscape, touch-first.
    Every selector Homepage relies on is styled; values only, no removals.
-   Target: no internal scroll, large hit areas, readable at arm's length. */
+   Priority: get the cards above the fold. The header is one compact strip. */
 
 /* ---------- Tokens ---------- */
 :root {
@@ -8,15 +8,15 @@
   --ink-1: #0b1220;
   --ink-2: #101a2c;
   --tide: #0d2330;
-  --surface: rgba(22, 33, 52, 0.58);
-  --surface-hover: rgba(34, 49, 76, 0.68);
+  --surface: rgba(22, 33, 52, 0.62);
+  --surface-hover: rgba(34, 49, 76, 0.74);
   --line: rgba(170, 195, 235, 0.14);
   --line-strong: rgba(170, 195, 235, 0.30);
   --text: #e8edf7;
   --text-dim: #9aa8c2;
   --accent: #9db4ff;
   --accent-soft: rgba(157, 180, 255, 0.16);
-  --radius: 16px;
+  --radius: 14px;
   --font: "Avenir Next", "Segoe UI", "Helvetica Neue", system-ui, -apple-system, sans-serif;
 }
 
@@ -34,24 +34,111 @@ html, body, #page_container {
   -webkit-tap-highlight-color: transparent;
 }
 
-/* ---------- Group headings ---------- */
-h2, .service-group-name {
-  color: var(--text) !important;
-  font-family: var(--font);
-  font-size: 1.05rem !important;
-  font-weight: 500;
-  letter-spacing: 0.10em !important;
-  text-transform: uppercase !important;
-  padding: 0.4rem 0.25rem 0.6rem;
+/* Tight page padding — every pixel counts on 8" */
+#page_container {
+  padding: 6px 10px !important;
 }
 
-/* ---------- Tabs ---------- */
+/* ---------- Header strip: force ONE row ---------- */
+/* Homepage wraps the widgets in a flex-wrap row that breaks onto a second
+   line on narrow screens — that was the 156px tall header. Stop the wrap
+   and let each stat shrink instead. */
+#information-widgets {
+  gap: 6px !important;
+  margin-bottom: 4px !important;
+}
+
+#information-widgets > div,
+#information-widgets .flex-wrap {
+  flex-wrap: nowrap !important;
+  gap: 6px !important;
+  align-items: stretch !important;
+  overflow: hidden !important;
+}
+
+#information-widgets .information-widget {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  white-space: nowrap !important;
+}
+
+.information-widget,
+.information-widget * {
+  color: #e8edf7 !important;
+}
+
+.information-widget {
+  background: var(--surface) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: none !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 0.35rem 0.55rem !important;
+  min-height: 0 !important;
+}
+
+/* Greeting is not used; kept cardless and small if it ever returns */
+.information-widget-greeting {
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  font-size: 1.1rem !important;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+
+.information-widget-resource {
+  font-size: 0.95rem !important;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15 !important;
+}
+
+.information-widget-resource .label,
+.information-widget-resource [class*="text-theme-400"] {
+  font-size: 0.62rem !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-dim) !important;
+}
+
+/* The hairlines under each stat become readable bars */
+.information-widget-resource .progress,
+.information-widget-resource [class*="progress"] {
+  height: 4px !important;
+  border-radius: 2px !important;
+  margin-top: 4px !important;
+}
+
+.information-widget-datetime,
+.information-widget-openmeteo,
+.information-widget-search {
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0.2rem 0.4rem !important;
+}
+
+.information-widget-search input {
+  background: transparent;
+  border: 0;
+  font-size: 0.95rem;
+}
+
+/* ---------- Tabs: compact pills ---------- */
+[role="tablist"] {
+  margin: 2px 0 6px !important;
+  gap: 6px !important;
+}
+
 [role="tab"] {
   color: var(--text-dim) !important;
-  font-size: 1.05rem;
+  font-size: 0.9rem !important;
   font-weight: 500;
-  min-height: 52px !important;
-  padding: 0.6rem 1.4rem !important;
+  min-height: 34px !important;
+  padding: 0.28rem 1rem !important;
   border: 1px solid var(--line) !important;
   border-radius: 999px !important;
   background: var(--surface) !important;
@@ -67,7 +154,6 @@ h2, .service-group-name {
   color: var(--text) !important;
   background: var(--accent-soft) !important;
   border-color: var(--accent) !important;
-  box-shadow: 0 0 0 1px rgba(157, 180, 255, 0.25) inset;
 }
 
 [role="tab"]:focus-visible,
@@ -78,18 +164,30 @@ h2, .service-group-name {
   outline-offset: 2px;
 }
 
+/* ---------- Group headings: small, flat ---------- */
+h2, .service-group-name {
+  color: var(--text-dim) !important;
+  font-family: var(--font);
+  font-size: 0.68rem !important;
+  font-weight: 600;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  padding: 0 !important;
+  margin: 8px 2px 5px !important;
+}
+
 /* ---------- Service cards ---------- */
 .service {
-  margin-bottom: 0.6rem;
+  margin-bottom: 0 !important;
 }
 
 .service-card {
-  min-height: 92px !important;
-  padding: 0.7rem 0.6rem !important;
+  min-height: 74px !important;
+  padding: 0.5rem 0.55rem !important;
   background: var(--surface) !important;
   border: 1px solid var(--line) !important;
   border-radius: var(--radius) !important;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32) !important;
+  box-shadow: none !important;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   color: var(--text) !important;
@@ -106,70 +204,19 @@ h2, .service-group-name {
 .service-card .service-title,
 .service-card [class*="service-name"] {
   color: var(--text) !important;
-  font-size: 1rem !important;
+  font-size: 0.92rem !important;
   font-weight: 600 !important;
 }
 
 .service-card .service-description,
 .service-card [class*="service-description"] {
   color: var(--text-dim) !important;
-  font-size: 0.82rem !important;
+  font-size: 0.72rem !important;
 }
 
-/* Status dots: bigger, readable across a room */
 .service-card [class*="status"] {
-  width: 10px !important;
-  height: 10px !important;
-}
-
-/* ---------- Info widgets ---------- */
-.information-widget,
-.information-widget * {
-  color: #e8edf7 !important;
-}
-
-.information-widget {
-  background: var(--surface) !important;
-  border: 1px solid var(--line) !important;
-  border-radius: var(--radius) !important;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28) !important;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-.information-widget-greeting {
-  font-weight: 300;
-  letter-spacing: 0.03em;
-  padding: 0.4rem 0.9rem;
-  font-size: 1.5rem !important;
-}
-
-.information-widget-resource {
-  padding: 0.5rem 0.9rem;
-  min-height: 52px;
-  font-size: 1.05rem !important;
-  font-variant-numeric: tabular-nums;
-}
-
-.information-widget-datetime {
-  font-weight: 300;
-  letter-spacing: 0.02em;
-  font-size: 1.05rem !important;
-}
-
-.information-widget-openmeteo {
-  padding: 0.4rem 0.8rem;
-}
-
-.information-widget-search {
-  min-height: 52px;
-  border-radius: var(--radius);
-}
-
-.information-widget-search input {
-  background: transparent;
-  border: 0;
-  font-size: 1rem;
+  width: 8px !important;
+  height: 8px !important;
 }
 
 /* ---------- Bookmarks (unused, kept styled) ---------- */
@@ -177,34 +224,24 @@ h2, .service-group-name {
 .bookmark {
   background: var(--surface) !important;
   border: 1px solid var(--line) !important;
-  border-radius: 14px !important;
+  border-radius: 12px !important;
   color: var(--text) !important;
-  min-height: 48px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  min-height: 44px;
 }
 
-/* ---------- Tablet landscape: generous gutters, tall cards ---------- */
+/* ---------- Landscape tablet ---------- */
 @media (min-width: 900px) and (max-width: 1400px) {
-  #page_container { padding: 10px 14px !important; }
-  .service-card { min-height: 100px !important; }
+  #page_container { padding: 8px 12px !important; }
+  .service-card { min-height: 80px !important; }
 }
 
-/* ---------- Portrait / narrow fallback ---------- */
+/* ---------- Portrait / narrow ---------- */
 @media (max-width: 899px) {
-  #page_container { padding: 8px !important; }
-
-  h2, .service-group-name {
-    font-size: 1rem !important;
-    padding: 0.3rem 0.2rem 0.5rem;
-  }
-
-  .service-card {
-    min-height: 84px !important;
-    border-radius: 14px !important;
-  }
-
-  .information-widget-greeting { font-size: 1.35rem !important; }
-  [role="tab"] { min-height: 48px !important; padding: 0.6rem 1.2rem !important; }
+  #page_container { padding: 6px !important; }
+  #information-widgets { gap: 6px !important; }
+  .information-widget-resource { font-size: 0.85rem !important; }
+  .service-card { min-height: 70px !important; }
+  [role="tab"] { min-height: 32px !important; padding: 0.25rem 0.85rem !important; }
 }
 
 /* ---------- Reduced motion — battery matters on a 4 GB tablet ---------- */

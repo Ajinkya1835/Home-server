@@ -1,10 +1,9 @@
 ---
-# Large, touch-first info widgets for an 8" landscape screen.
-# NOTE: the clock widget renders "Missing" on homepage 2.10.0 (verified) —
-# greeting is the known-working alternative on this version.
-- greeting:
-    text_size: 3xl
-    text: Command Centre
+# Compact header for an 8" landscape screen.
+# No greeting card (title is already in settings.yaml) and no search field —
+# both were eating half the viewport and pushing the cards below the fold.
+# NOTE: the clock widget renders "Missing" on homepage 2.10.0 (verified) and
+# datetime has no card while `headerStyle` is clean, so neither is used here.
 
 - resources:
     label: Server
@@ -18,8 +17,3 @@
 - resources:
     label: Backup
     disk: /mnt/backup
-
-- search:
-    provider: duckduckgo
-    target: _blank
-    showUrl: false
