@@ -141,11 +141,9 @@ VOLUME_NAME
 ```
 tcp 0.0.0.0:22
 tcp 100.94.248.64:27017
-tcp 100.94.248.64%tailscale0:10000
 tcp 100.94.248.64%tailscale0:443
 tcp 100.94.248.64%tailscale0:5433
 tcp 100.94.248.64%tailscale0:61581
-tcp 100.94.248.64%tailscale0:8443
 tcp 100.94.248.64%tailscale0:8444
 tcp 100.94.248.64%tailscale0:8445
 tcp 100.94.248.64%tailscale0:8450
@@ -188,11 +186,9 @@ tcp 192.168.29.106:9004
 tcp 192.168.29.106:9005
 tcp [::]:22
 tcp *:3000
-tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:10000
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:35376
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:443
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:5433
-tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8443
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8444
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8445
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8450
@@ -299,23 +295,17 @@ PATH=/usr/lib/sysstat:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 ```
 
 
-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
-|-- tcp://100.94.248.64:8456
-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
-|--> tcp://127.0.0.1:9120
 |-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
 |-- tcp://100.94.248.64:5433
 |-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
 |--> tcp://127.0.0.1:5433
-
-https://ajinkya.tail32b205.ts.net:10000 (Funnel on)
-|-- / proxy http://127.0.0.1:8096
+|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+|-- tcp://100.94.248.64:8456
+|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+|--> tcp://127.0.0.1:9120
 
 https://ajinkya.tail32b205.ts.net (Funnel on)
 |-- / proxy http://127.0.0.1:8480
-
-https://ajinkya.tail32b205.ts.net:8443 (Funnel on)
-|-- / proxy http://127.0.0.1:8081
 
 https://ajinkya.tail32b205.ts.net:8444 (tailnet only)
 |-- / proxy http://127.0.0.1:2283
@@ -441,4 +431,4 @@ e4f672f487a4 /home/ajinkya/docker/n8n/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-11 22:50:05_
+_Last change recorded: 2026-12-11 23:00:14_
