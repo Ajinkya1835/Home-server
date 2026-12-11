@@ -278,14 +278,14 @@ PATH=/usr/lib/sysstat:/usr/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 ```
 
 
-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
-|-- tcp://100.94.248.64:8456
-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
-|--> tcp://127.0.0.1:9120
 |-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
 |-- tcp://100.94.248.64:5433
 |-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
 |--> tcp://127.0.0.1:5433
+|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+|-- tcp://100.94.248.64:8456
+|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+|--> tcp://127.0.0.1:9120
 
 https://ajinkya.tail32b205.ts.net (Funnel on)
 |-- / proxy http://127.0.0.1:8480
@@ -418,4 +418,4 @@ aaa415ab4b0f /home/ajinkya/docker/pgadmin/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-12 03:20:07_
+_Last change recorded: 2026-12-12 03:50:06_
