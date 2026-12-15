@@ -2,6 +2,98 @@
 
 Auto-generated, newest first.
 
+## 2026-12-15 06:10:05
+```diff
+-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+-|-- tcp://100.94.248.64:5433
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+-|--> tcp://127.0.0.1:5433
++|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
++|-- tcp://100.94.248.64:5433
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
++|--> tcp://127.0.0.1:5433
+pkg -cpp-11	11.4.0-1ubuntu1~22.04.3
+pkg -cpp-12	12.3.0-1ubuntu1~22.04.3
+pkg +cpp-11	11.4.0-1ubuntu1~22.04.5
+pkg +cpp-12	12.3.0-1ubuntu1~22.04.5
+pkg -g++-11	11.4.0-1ubuntu1~22.04.3
+pkg +g++-11	11.4.0-1ubuntu1~22.04.5
+pkg -gcc-11	11.4.0-1ubuntu1~22.04.3
+pkg -gcc-11-base:amd64	11.4.0-1ubuntu1~22.04.3
+pkg -gcc-12	12.3.0-1ubuntu1~22.04.3
+pkg -gcc-12-base:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +gcc-11	11.4.0-1ubuntu1~22.04.5
+pkg +gcc-11-base:amd64	11.4.0-1ubuntu1~22.04.5
+pkg +gcc-12	12.3.0-1ubuntu1~22.04.5
+pkg +gcc-12-base:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -gir1.2-pango-1.0:amd64	1.50.6+ds-2ubuntu1
+pkg +gir1.2-pango-1.0:amd64	1.50.6+ds-2ubuntu1.1
+pkg -libarchive13:amd64	3.6.0-1ubuntu1.9
+pkg +libarchive13:amd64	3.6.0-1ubuntu1.10
+pkg -libasan6:amd64	11.4.0-1ubuntu1~22.04.3
+pkg -libasan8:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libasan6:amd64	11.4.0-1ubuntu1~22.04.5
+pkg +libasan8:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libatomic1:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libatomic1:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libcc1-0:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libcc1-0:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libgcc-11-dev:amd64	11.4.0-1ubuntu1~22.04.3
+pkg -libgcc-12-dev:amd64	12.3.0-1ubuntu1~22.04.3
+pkg -libgcc-s1:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libgcc-11-dev:amd64	11.4.0-1ubuntu1~22.04.5
+pkg +libgcc-12-dev:amd64	12.3.0-1ubuntu1~22.04.5
+pkg +libgcc-s1:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libgfortran5:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libgfortran5:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libgomp1:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libgomp1:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libitm1:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libitm1:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -liblsan0:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +liblsan0:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libpango-1.0-0:amd64	1.50.6+ds-2ubuntu1
+pkg -libpangocairo-1.0-0:amd64	1.50.6+ds-2ubuntu1
+pkg -libpangoft2-1.0-0:amd64	1.50.6+ds-2ubuntu1
+pkg +libpango-1.0-0:amd64	1.50.6+ds-2ubuntu1.1
+pkg +libpangocairo-1.0-0:amd64	1.50.6+ds-2ubuntu1.1
+pkg +libpangoft2-1.0-0:amd64	1.50.6+ds-2ubuntu1.1
+pkg -libpangoxft-1.0-0:amd64	1.50.6+ds-2ubuntu1
+pkg +libpangoxft-1.0-0:amd64	1.50.6+ds-2ubuntu1.1
+pkg -libquadmath0:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libquadmath0:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libsmbclient:amd64	2:4.15.13+dfsg-0ubuntu1.14
+pkg +libsmbclient:amd64	2:4.15.13+dfsg-0ubuntu1.15
+pkg -libstdc++-11-dev:amd64	11.4.0-1ubuntu1~22.04.3
+pkg -libstdc++6:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libstdc++-11-dev:amd64	11.4.0-1ubuntu1~22.04.5
+pkg +libstdc++6:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libtsan0:amd64	11.4.0-1ubuntu1~22.04.3
+pkg -libtsan2:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libtsan0:amd64	11.4.0-1ubuntu1~22.04.5
+pkg +libtsan2:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libubsan1:amd64	12.3.0-1ubuntu1~22.04.3
+pkg +libubsan1:amd64	12.3.0-1ubuntu1~22.04.5
+pkg -libwavpack1:amd64	5.4.0-1build2
+pkg +libwavpack1:amd64	5.4.0-1ubuntu0.1
+pkg -libwbclient0:amd64	2:4.15.13+dfsg-0ubuntu1.14
+pkg +libwbclient0:amd64	2:4.15.13+dfsg-0ubuntu1.15
+pkg -python3-samba	2:4.15.13+dfsg-0ubuntu1.14
+pkg +python3-samba	2:4.15.13+dfsg-0ubuntu1.15
+pkg -samba	2:4.15.13+dfsg-0ubuntu1.14
+pkg -samba-common	2:4.15.13+dfsg-0ubuntu1.14
+pkg -samba-common-bin	2:4.15.13+dfsg-0ubuntu1.14
+pkg -samba-dsdb-modules:amd64	2:4.15.13+dfsg-0ubuntu1.14
+pkg -samba-libs:amd64	2:4.15.13+dfsg-0ubuntu1.14
+pkg -samba-vfs-modules:amd64	2:4.15.13+dfsg-0ubuntu1.14
+pkg +samba	2:4.15.13+dfsg-0ubuntu1.15
+pkg +samba-common	2:4.15.13+dfsg-0ubuntu1.15
+pkg +samba-common-bin	2:4.15.13+dfsg-0ubuntu1.15
+pkg +samba-dsdb-modules:amd64	2:4.15.13+dfsg-0ubuntu1.15
+pkg +samba-libs:amd64	2:4.15.13+dfsg-0ubuntu1.15
+pkg +samba-vfs-modules:amd64	2:4.15.13+dfsg-0ubuntu1.15
+```
+
 ## 2026-12-15 06:00:05
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
