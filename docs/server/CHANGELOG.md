@@ -2,6 +2,26 @@
 
 Auto-generated, newest first.
 
+## 2026-12-15 12:00:05
+```diff
+-sda    238.5G CONSISTENT SSD S7 256GB             
+-├─sda1   512M                         vfat        /boot/efi
+-└─sda2   238G                         ext4        /
+-sdb    465.8G Tech                    crypto_LUKS 
++sda    465.8G Tech                    crypto_LUKS 
++sdb    238.5G CONSISTENT SSD S7 256GB             
++├─sdb1   512M                         vfat        /boot/efi
++└─sdb2   238G                         ext4        /
+-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+-|-- tcp://100.94.248.64:5433
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+-|--> tcp://127.0.0.1:5433
++|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
++|-- tcp://100.94.248.64:5433
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
++|--> tcp://127.0.0.1:5433
+```
+
 ## 2026-12-15 10:40:04
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
