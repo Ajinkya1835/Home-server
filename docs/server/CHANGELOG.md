@@ -2,6 +2,38 @@
 
 Auto-generated, newest first.
 
+## 2026-12-16 06:50:10
+```diff
+-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+-|-- tcp://100.94.248.64:5433
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+-|--> tcp://127.0.0.1:5433
++|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
++|-- tcp://100.94.248.64:5433
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
++|--> tcp://127.0.0.1:5433
+pkg -dpkg	1.21.1ubuntu2.6
+pkg -dpkg-dev	1.21.1ubuntu2.6
+pkg +dpkg	1.21.1ubuntu2.7
+pkg +dpkg-dev	1.21.1ubuntu2.7
+pkg -libbpf0:amd64	1:0.5.0-1ubuntu22.04.1
+pkg +libbpf0:amd64	1:0.5.0-1ubuntu22.04.2
+pkg -libdpkg-perl	1.21.1ubuntu2.6
+pkg +libdpkg-perl	1.21.1ubuntu2.7
+pkg -libgphoto2-6:amd64	2.5.27-1ubuntu0.2
+pkg -libgphoto2-l10n	2.5.27-1ubuntu0.2
+pkg -libgphoto2-port12:amd64	2.5.27-1ubuntu0.2
+pkg +libgphoto2-6:amd64	2.5.27-1ubuntu0.3
+pkg +libgphoto2-l10n	2.5.27-1ubuntu0.3
+pkg +libgphoto2-port12:amd64	2.5.27-1ubuntu0.3
+pkg -patch	2.7.6-7ubuntu0.22.04.1
+pkg +patch	2.7.6-7ubuntu0.22.04.2
+pkg -sudo	1.9.9-1ubuntu2.7
+pkg +sudo	1.9.9-1ubuntu2.8
+pkg -xdg-dbus-proxy	0.1.3-1ubuntu0.1
+pkg +xdg-dbus-proxy	0.1.3-1ubuntu0.2
+```
+
 ## 2026-12-16 06:40:04
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
