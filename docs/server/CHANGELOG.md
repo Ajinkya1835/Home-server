@@ -2,6 +2,11 @@
 
 Auto-generated, newest first.
 
+## 2026-12-18 12:50:04
+```diff
+-tcp 100.94.248.64:8899
+```
+
 ## 2026-12-18 12:40:13
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
