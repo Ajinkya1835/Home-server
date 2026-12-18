@@ -2,6 +2,96 @@
 
 Auto-generated, newest first.
 
+## 2026-12-18 07:00:04
+```diff
+-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+-|-- tcp://100.94.248.64:8456
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+-|--> tcp://127.0.0.1:9120
++|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
++|-- tcp://100.94.248.64:8456
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
++|--> tcp://127.0.0.1:9120
+pkg -avahi-autoipd	0.8-5ubuntu5.5
+pkg -avahi-daemon	0.8-5ubuntu5.5
+pkg -avahi-utils	0.8-5ubuntu5.5
+pkg +avahi-autoipd	0.8-5ubuntu5.6
+pkg +avahi-daemon	0.8-5ubuntu5.6
+pkg +avahi-utils	0.8-5ubuntu5.6
+pkg -gir1.2-gdkpixbuf-2.0:amd64	2.42.8+dfsg-1ubuntu0.5
+pkg +gir1.2-gdkpixbuf-2.0:amd64	2.42.8+dfsg-1ubuntu0.6
+pkg -gstreamer1.0-alsa:amd64	1.20.1-1ubuntu0.10
+pkg +gstreamer1.0-alsa:amd64	1.20.1-1ubuntu0.11
+pkg -gstreamer1.0-gl:amd64	1.20.1-1ubuntu0.10
+pkg +gstreamer1.0-gl:amd64	1.20.1-1ubuntu0.11
+pkg -gstreamer1.0-plugins-base:amd64	1.20.1-1ubuntu0.10
+pkg -gstreamer1.0-plugins-base-apps	1.20.1-1ubuntu0.10
+pkg +gstreamer1.0-plugins-base:amd64	1.20.1-1ubuntu0.11
+pkg +gstreamer1.0-plugins-base-apps	1.20.1-1ubuntu0.11
+pkg -gstreamer1.0-x:amd64	1.20.1-1ubuntu0.10
+pkg +gstreamer1.0-x:amd64	1.20.1-1ubuntu0.11
+pkg -hplip	3.21.12+dfsg0-1ubuntu0.4
+pkg -hplip-data	3.21.12+dfsg0-1ubuntu0.4
+pkg +hplip	3.21.12+dfsg0-1ubuntu0.5
+pkg +hplip-data	3.21.12+dfsg0-1ubuntu0.5
+pkg -libavahi-client3:amd64	0.8-5ubuntu5.5
+pkg -libavahi-common3:amd64	0.8-5ubuntu5.5
+pkg -libavahi-common-data:amd64	0.8-5ubuntu5.5
+pkg -libavahi-core7:amd64	0.8-5ubuntu5.5
+pkg -libavahi-glib1:amd64	0.8-5ubuntu5.5
+pkg +libavahi-client3:amd64	0.8-5ubuntu5.6
+pkg +libavahi-common3:amd64	0.8-5ubuntu5.6
+pkg +libavahi-common-data:amd64	0.8-5ubuntu5.6
+pkg +libavahi-core7:amd64	0.8-5ubuntu5.6
+pkg +libavahi-glib1:amd64	0.8-5ubuntu5.6
+pkg -libgd3:amd64	2.3.0-2ubuntu2.3
+pkg +libgd3:amd64	2.3.0-2ubuntu2.4
+pkg -libgdk-pixbuf-2.0-0:amd64	2.42.8+dfsg-1ubuntu0.5
+pkg -libgdk-pixbuf2.0-bin	2.42.8+dfsg-1ubuntu0.5
+pkg -libgdk-pixbuf2.0-common	2.42.8+dfsg-1ubuntu0.5
+pkg +libgdk-pixbuf-2.0-0:amd64	2.42.8+dfsg-1ubuntu0.6
+pkg +libgdk-pixbuf2.0-bin	2.42.8+dfsg-1ubuntu0.6
+pkg +libgdk-pixbuf2.0-common	2.42.8+dfsg-1ubuntu0.6
+pkg -libgstreamer-gl1.0-0:amd64	1.20.1-1ubuntu0.10
+pkg -libgstreamer-plugins-base1.0-0:amd64	1.20.1-1ubuntu0.10
+pkg +libgstreamer-gl1.0-0:amd64	1.20.1-1ubuntu0.11
+pkg +libgstreamer-plugins-base1.0-0:amd64	1.20.1-1ubuntu0.11
+pkg -libhpmud0:amd64	3.21.12+dfsg0-1ubuntu0.4
+pkg +libhpmud0:amd64	3.21.12+dfsg0-1ubuntu0.5
+pkg -libpam-sss:amd64	2.6.3-1ubuntu3.10
+pkg +libpam-sss:amd64	2.6.3-1ubuntu3.11
+pkg -libperl5.34:amd64	5.34.0-3ubuntu1.11
+pkg +libperl5.34:amd64	5.34.0-3ubuntu1.12
+pkg -libsane-hpaio:amd64	3.21.12+dfsg0-1ubuntu0.4
+pkg +libsane-hpaio:amd64	3.21.12+dfsg0-1ubuntu0.5
+pkg -perl	5.34.0-3ubuntu1.11
+pkg -perl-base	5.34.0-3ubuntu1.11
+pkg -perl-modules-5.34	5.34.0-3ubuntu1.11
+pkg +perl	5.34.0-3ubuntu1.12
+pkg +perl-base	5.34.0-3ubuntu1.12
+pkg +perl-modules-5.34	5.34.0-3ubuntu1.12
+pkg -printer-driver-hpcups	3.21.12+dfsg0-1ubuntu0.4
+pkg +printer-driver-hpcups	3.21.12+dfsg0-1ubuntu0.5
+pkg -printer-driver-postscript-hp	3.21.12+dfsg0-1ubuntu0.4
+pkg +printer-driver-postscript-hp	3.21.12+dfsg0-1ubuntu0.5
+pkg -python3-pkg-resources	59.6.0-1.2ubuntu0.22.04.3
+pkg +python3-pkg-resources	59.6.0-1.2ubuntu0.22.04.4
+pkg -python3-setuptools	59.6.0-1.2ubuntu0.22.04.3
+pkg -python3-setuptools-whl	59.6.0-1.2ubuntu0.22.04.3
+pkg +python3-setuptools	59.6.0-1.2ubuntu0.22.04.4
+pkg +python3-setuptools-whl	59.6.0-1.2ubuntu0.22.04.4
+pkg -rsync	3.2.8-0ubuntu0.22.04.1
+pkg +rsync	3.2.8-0ubuntu0.22.04.2
+pkg -vim-common	2:8.2.3995-1ubuntu2.36
+pkg -vim-tiny	2:8.2.3995-1ubuntu2.36
+pkg +vim-common	2:8.2.3995-1ubuntu2.37
+pkg +vim-tiny	2:8.2.3995-1ubuntu2.37
+pkg -wget	1.21.2-2ubuntu1.5
+pkg +wget	1.21.2-2ubuntu1.6
+pkg -xxd	2:8.2.3995-1ubuntu2.36
+pkg +xxd	2:8.2.3995-1ubuntu2.37
+```
+
 ## 2026-12-18 06:40:05
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
