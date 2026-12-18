@@ -131,6 +131,7 @@ portainer_data
 ```
 tcp 0.0.0.0:22
 tcp 0.0.0.0:3031
+tcp 100.94.248.64:8899
 tcp 100.94.248.64%tailscale0:443
 tcp 100.94.248.64%tailscale0:5433
 tcp 100.94.248.64%tailscale0:61581
@@ -418,4 +419,4 @@ aaa415ab4b0f /home/ajinkya/docker/pgadmin/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2026-12-18 12:20:05_
+_Last change recorded: 2026-12-18 12:30:04_
