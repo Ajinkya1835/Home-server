@@ -2,6 +2,18 @@
 
 Auto-generated, newest first.
 
+## 2026-12-19 07:00:05
+```diff
+-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+-|-- tcp://100.94.248.64:8456
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+-|--> tcp://127.0.0.1:9120
++|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
++|-- tcp://100.94.248.64:8456
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
++|--> tcp://127.0.0.1:9120
+```
+
 ## 2026-12-19 06:50:04
 ```diff
 pkg -gir1.2-gstreamer-1.0:amd64	1.20.3-0ubuntu1.2
