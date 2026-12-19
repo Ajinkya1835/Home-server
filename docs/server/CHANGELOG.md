@@ -2,6 +2,28 @@
 
 Auto-generated, newest first.
 
+## 2026-12-19 06:50:04
+```diff
+pkg -gir1.2-gstreamer-1.0:amd64	1.20.3-0ubuntu1.2
+pkg +gir1.2-gstreamer-1.0:amd64	1.20.3-0ubuntu1.3
+pkg -gstreamer1.0-tools	1.20.3-0ubuntu1.2
+pkg +gstreamer1.0-tools	1.20.3-0ubuntu1.3
+pkg -libgstreamer1.0-0:amd64	1.20.3-0ubuntu1.2
+pkg +libgstreamer1.0-0:amd64	1.20.3-0ubuntu1.3
+pkg -libperl5.34:amd64	5.34.0-3ubuntu1.12
+pkg +libperl5.34:amd64	5.34.0-3ubuntu1.13
+pkg -libtalloc2:amd64	2.3.3-2build1
+pkg +libtalloc2:amd64	2.3.3-2ubuntu0.1
+pkg -perl	5.34.0-3ubuntu1.12
+pkg -perl-base	5.34.0-3ubuntu1.12
+pkg -perl-modules-5.34	5.34.0-3ubuntu1.12
+pkg +perl	5.34.0-3ubuntu1.13
+pkg +perl-base	5.34.0-3ubuntu1.13
+pkg +perl-modules-5.34	5.34.0-3ubuntu1.13
+pkg -python3-talloc:amd64	2.3.3-2build1
+pkg +python3-talloc:amd64	2.3.3-2ubuntu0.1
+```
+
 ## 2026-12-19 06:30:04
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
