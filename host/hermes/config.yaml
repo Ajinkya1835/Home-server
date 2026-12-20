@@ -1,4 +1,4 @@
-_config_version: 56
+_config_version: 59
 database:
   journal_mode: wal
 runtime:
@@ -8,10 +8,13 @@ attachments:
 plugins:
   clone_timeout_seconds: 300
   enabled:
+    - google
     - hermes-mobile-app-connector
     - minimalist-themes
+    - qqbot
     - quota
     - tool-slimmer
+    - weixin
   disabled: []
   auto_apply: true
 model:
@@ -190,8 +193,7 @@ stt:
 code_execution:
   timeout: 300
   max_tool_calls: 50
-delegation:
-  max_iterations: 250
+delegation: {}
 display:
   compact: true
   cleanup_progress: false
@@ -349,4 +351,9 @@ auxiliary:
     provider: nvidia
     model: nvidia/nemotron-3.5-lightning-30b-a3b
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+_left_core_installed:
+  - google
