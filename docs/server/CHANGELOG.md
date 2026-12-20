@@ -2,6 +2,34 @@
 
 Auto-generated, newest first.
 
+## 2026-12-20 07:00:05
+```diff
+pkg -curl	7.81.0-1ubuntu1.30
+pkg +curl	7.81.0-1ubuntu1.32
+pkg -libcurl3-gnutls:amd64	7.81.0-1ubuntu1.30
+pkg -libcurl4:amd64	7.81.0-1ubuntu1.30
+pkg +libcurl3-gnutls:amd64	7.81.0-1ubuntu1.32
+pkg +libcurl4:amd64	7.81.0-1ubuntu1.32
+pkg -libsmbclient:amd64	2:4.15.13+dfsg-0ubuntu1.15
+pkg +libsmbclient:amd64	2:4.15.13+dfsg-0ubuntu1.17
+pkg -libwbclient0:amd64	2:4.15.13+dfsg-0ubuntu1.15
+pkg +libwbclient0:amd64	2:4.15.13+dfsg-0ubuntu1.17
+pkg -python3-samba	2:4.15.13+dfsg-0ubuntu1.15
+pkg +python3-samba	2:4.15.13+dfsg-0ubuntu1.17
+pkg -samba	2:4.15.13+dfsg-0ubuntu1.15
+pkg -samba-common	2:4.15.13+dfsg-0ubuntu1.15
+pkg -samba-common-bin	2:4.15.13+dfsg-0ubuntu1.15
+pkg -samba-dsdb-modules:amd64	2:4.15.13+dfsg-0ubuntu1.15
+pkg -samba-libs:amd64	2:4.15.13+dfsg-0ubuntu1.15
+pkg -samba-vfs-modules:amd64	2:4.15.13+dfsg-0ubuntu1.15
+pkg +samba	2:4.15.13+dfsg-0ubuntu1.17
+pkg +samba-common	2:4.15.13+dfsg-0ubuntu1.17
+pkg +samba-common-bin	2:4.15.13+dfsg-0ubuntu1.17
+pkg +samba-dsdb-modules:amd64	2:4.15.13+dfsg-0ubuntu1.17
+pkg +samba-libs:amd64	2:4.15.13+dfsg-0ubuntu1.17
+pkg +samba-vfs-modules:amd64	2:4.15.13+dfsg-0ubuntu1.17
+```
+
 ## 2026-12-20 06:30:12
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
