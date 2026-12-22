@@ -2,6 +2,18 @@
 
 Auto-generated, newest first.
 
+## 2026-12-22 06:10:05
+```diff
+pkg -libgssapi-krb5-2:amd64	1.19.2-2ubuntu0.12
+pkg +libgssapi-krb5-2:amd64	1.19.2-2ubuntu0.13
+pkg -libk5crypto3:amd64	1.19.2-2ubuntu0.12
+pkg +libk5crypto3:amd64	1.19.2-2ubuntu0.13
+pkg -libkrb5-3:amd64	1.19.2-2ubuntu0.12
+pkg -libkrb5support0:amd64	1.19.2-2ubuntu0.12
+pkg +libkrb5-3:amd64	1.19.2-2ubuntu0.13
+pkg +libkrb5support0:amd64	1.19.2-2ubuntu0.13
+```
+
 ## 2026-12-22 06:00:04
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
