@@ -2,6 +2,22 @@
 
 Auto-generated, newest first.
 
+## 2026-12-24 06:10:12
+```diff
+-|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
+-|-- tcp://100.94.248.64:8456
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
+-|--> tcp://127.0.0.1:9120
++|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
++|-- tcp://100.94.248.64:8456
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:8456
++|--> tcp://127.0.0.1:9120
+pkg -libcaca0:amd64	0.99.beta19-2.2ubuntu4.2
+pkg +libcaca0:amd64	0.99.beta19-2.2ubuntu4.3
+pkg -liberror-perl	0.17029-1
+pkg +liberror-perl	0.17029-1ubuntu0.22.04.1
+```
+
 ## 2026-12-24 05:40:12
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
