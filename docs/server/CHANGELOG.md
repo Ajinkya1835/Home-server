@@ -2,6 +2,55 @@
 
 Auto-generated, newest first.
 
+## 2026-12-26 06:30:22
+```diff
+-- Installed packages: 1821
++- Installed packages: 1824
+-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+-|-- tcp://100.94.248.64:5433
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+-|--> tcp://127.0.0.1:5433
++|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
++|-- tcp://100.94.248.64:5433
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
++|--> tcp://127.0.0.1:5433
+pkg -libc6:amd64	2.35-0ubuntu3.19
+pkg -libc6-dbg:amd64	2.35-0ubuntu3.19
+pkg -libc6-dev:amd64	2.35-0ubuntu3.19
+pkg +libc6:amd64	2.35-0ubuntu3.20
+pkg +libc6-dbg:amd64	2.35-0ubuntu3.20
+pkg +libc6-dev:amd64	2.35-0ubuntu3.20
+pkg -libc-bin	2.35-0ubuntu3.19
+pkg +libc-bin	2.35-0ubuntu3.20
+pkg -libc-dev-bin	2.35-0ubuntu3.19
+pkg -libc-devtools	2.35-0ubuntu3.19
+pkg +libc-dev-bin	2.35-0ubuntu3.20
+pkg +libc-devtools	2.35-0ubuntu3.20
+pkg -libexpat1:amd64	2.4.7-1ubuntu0.13
+pkg -libexpat1-dev:amd64	2.4.7-1ubuntu0.13
+pkg +libexpat1:amd64	2.4.7-1ubuntu0.14
+pkg +libexpat1-dev:amd64	2.4.7-1ubuntu0.14
+pkg -linux-generic-hwe-22.04	6.8.0-149.149~22.04.1
+pkg -linux-headers-6.8.0-138-generic	6.8.0-138.138~22.04.1
+pkg +linux-generic-hwe-22.04	6.8.0-163.163~22.04.1
+pkg -linux-headers-generic-hwe-22.04	6.8.0-149.149~22.04.1
+pkg -linux-hwe-6.8-headers-6.8.0-138	6.8.0-138.138~22.04.1
+pkg +linux-headers-6.8.0-163-generic	6.8.0-163.163~22.04.1
+pkg +linux-headers-generic-hwe-22.04	6.8.0-163.163~22.04.1
+pkg -linux-hwe-6.8-tools-6.8.0-138	6.8.0-138.138~22.04.1
+pkg +linux-hwe-6.8-headers-6.8.0-163	6.8.0-163.163~22.04.1
+pkg +linux-hwe-6.8-tools-6.8.0-163	6.8.0-163.163~22.04.1
+pkg -linux-image-generic-hwe-22.04	6.8.0-149.149~22.04.1
+pkg +linux-image-6.8.0-163-generic	6.8.0-163.163~22.04.1
+pkg +linux-image-generic-hwe-22.04	6.8.0-163.163~22.04.1
+pkg +linux-modules-6.8.0-163-generic	6.8.0-163.163~22.04.1
+pkg +linux-modules-extra-6.8.0-163-generic	6.8.0-163.163~22.04.1
+pkg -linux-tools-6.8.0-138-generic	6.8.0-138.138~22.04.1
+pkg +linux-tools-6.8.0-163-generic	6.8.0-163.163~22.04.1
+pkg -locales	2.35-0ubuntu3.19
+pkg +locales	2.35-0ubuntu3.20
+```
+
 ## 2026-12-26 06:10:04
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
