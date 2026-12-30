@@ -2,6 +2,42 @@
 
 Auto-generated, newest first.
 
+## 2026-12-30 06:20:16
+```diff
+pkg -cryptsetup	2:2.4.3-1ubuntu1.3
+pkg -cryptsetup-bin	2:2.4.3-1ubuntu1.3
+pkg -cryptsetup-initramfs	2:2.4.3-1ubuntu1.3
+pkg +cryptsetup	2:2.4.3-1ubuntu1.5
+pkg +cryptsetup-bin	2:2.4.3-1ubuntu1.5
+pkg +cryptsetup-initramfs	2:2.4.3-1ubuntu1.5
+pkg -curl	7.81.0-1ubuntu1.32
+pkg +curl	7.81.0-1ubuntu1.33
+pkg -libcryptsetup12:amd64	2:2.4.3-1ubuntu1.3
+pkg +libcryptsetup12:amd64	2:2.4.3-1ubuntu1.5
+pkg -libcurl3-gnutls:amd64	7.81.0-1ubuntu1.32
+pkg -libcurl4:amd64	7.81.0-1ubuntu1.32
+pkg +libcurl3-gnutls:amd64	7.81.0-1ubuntu1.33
+pkg +libcurl4:amd64	7.81.0-1ubuntu1.33
+pkg -libsqlite3-0:amd64	3.37.2-2ubuntu0.10
+pkg +libsqlite3-0:amd64	3.37.2-2ubuntu0.13
+pkg -linux-libc-dev:amd64	5.15.0-208.218
+pkg +linux-libc-dev:amd64	5.15.0-217.227
+pkg -linux-tools-common	5.15.0-208.218
+pkg +linux-tools-common	5.15.0-217.227
+pkg -python3-pil:amd64	9.0.1-1ubuntu0.7
+pkg +python3-pil:amd64	9.0.1-1ubuntu0.8
+pkg -rsyslog	8.2112.0-2ubuntu2.8
+pkg +rsyslog	8.2112.0-2ubuntu2.9
+pkg -sudo	1.9.9-1ubuntu2.8
+pkg +sudo	1.9.9-1ubuntu2.9
+pkg -vim-common	2:8.2.3995-1ubuntu2.37
+pkg -vim-tiny	2:8.2.3995-1ubuntu2.37
+pkg +vim-common	2:8.2.3995-1ubuntu2.38
+pkg +vim-tiny	2:8.2.3995-1ubuntu2.38
+pkg -xxd	2:8.2.3995-1ubuntu2.37
+pkg +xxd	2:8.2.3995-1ubuntu2.38
+```
+
 ## 2026-12-30 06:10:14
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)
