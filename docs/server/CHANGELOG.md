@@ -2,6 +2,11 @@
 
 Auto-generated, newest first.
 
+## 2027-01-01 09:50:06
+```diff
+-udp [fe80::ecd5:709f:a6ee:7334]%eno1:546
+```
+
 ## 2027-01-01 09:40:05
 ```diff
 -|-- tcp://ajinkya.tail32b205.ts.net:8456 (tailnet only)

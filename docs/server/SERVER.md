@@ -189,7 +189,6 @@ tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8464
 tcp [fd7a:115c:a1e0::5401:f8b2]%tailscale0:8465
 udp 127.0.0.53%lo:53
 udp [fe80::90af:b2ce:488d:5f9e]%wlo1:546
-udp [fe80::ecd5:709f:a6ee:7334]%eno1:546
 ```
 
 ## Enabled services
@@ -418,4 +417,4 @@ aaa415ab4b0f /home/ajinkya/docker/pgadmin/compose.yaml
 6a022230a456 /home/ajinkya/docker/scrutiny/docker-compose.yml
 ```
 
-_Last change recorded: 2027-01-01 09:40:05_
+_Last change recorded: 2027-01-01 09:50:06_
