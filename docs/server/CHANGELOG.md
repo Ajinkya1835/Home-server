@@ -2,6 +2,18 @@
 
 Auto-generated, newest first.
 
+## 2027-01-01 10:00:04
+```diff
+-|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
+-|-- tcp://100.94.248.64:5433
+-|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
+-|--> tcp://127.0.0.1:5433
++|-- tcp://ajinkya.tail32b205.ts.net:5433 (tailnet only)
++|-- tcp://100.94.248.64:5433
++|-- tcp://[fd7a:115c:a1e0::5401:f8b2]:5433
++|--> tcp://127.0.0.1:5433
+```
+
 ## 2027-01-01 09:50:06
 ```diff
 -udp [fe80::ecd5:709f:a6ee:7334]%eno1:546
